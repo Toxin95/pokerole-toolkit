@@ -89,6 +89,139 @@ document.getElementById('searchInput').addEventListener('input', e => {
   render();
 });
 
+// ── ICON RENDERER ───────────────────────────────────────────────
+const ICON_CONFIG = {
+  // STATUS CONDITIONS → colori per ogni ailment
+  status: {
+    'Paralyze':  { color: '#fdd835', bg: 'rgba(253,216,53,0.18)',  emoji: '⚡' },
+    'Burn':      { color: '#ff7043', bg: 'rgba(255,112,67,0.18)',  emoji: '🔥' },
+    'Burn 1':    { color: '#ff7043', bg: 'rgba(255,112,67,0.18)',  emoji: '🔥' },
+    'Burn 2':    { color: '#ff8c66', bg: 'rgba(255,112,67,0.20)',  emoji: '🔥' },
+    'Burn 3':    { color: '#ff5722', bg: 'rgba(255,87,34,0.22)',   emoji: '🔥' },
+    'Frozen':    { color: '#80deea', bg: 'rgba(128,222,234,0.18)', emoji: '❄️' },
+    'Sleep':     { color: '#b0bec5', bg: 'rgba(176,190,197,0.18)', emoji: '💤' },
+    'Poison':    { color: '#ce93d8', bg: 'rgba(206,147,216,0.18)', emoji: '☠️' },
+    'Poison+':   { color: '#ab47bc', bg: 'rgba(171,71,188,0.22)',  emoji: '☣️' },
+    'Confuse':   { color: '#4dd0e1', bg: 'rgba(77,208,225,0.18)',  emoji: '😵' },
+    'Flinch':    { color: '#f48fb1', bg: 'rgba(244,143,177,0.18)', emoji: '😨' },
+    'Love':      { color: '#f06292', bg: 'rgba(240,98,146,0.18)',  emoji: '💕' },
+    '_default':  { color: '#ce93d8', bg: 'rgba(206,147,216,0.15)', emoji: '◆' },
+  },
+  // BUFF → stat aumentata (utente)
+  buff: { color: '#81c784', bg: 'rgba(129,199,132,0.15)', arrow: '▲' },
+  // DEBUFF → stat ridotta (nemico)
+  debuff: { color: '#ef9a9a', bg: 'rgba(239,154,154,0.15)', arrow: '▼' },
+  // PRIORITY
+  priority: { color: '#ffb74d', bg: 'rgba(255,183,77,0.15)', symbol: '⚑' },
+  // HEAL
+  heal: { color: '#4fc3f7', bg: 'rgba(79,195,247,0.15)', symbol: '♥' },
+  // MECHANIC FLAGS
+  mechanic: {
+    'Never Fail':         { color: '#ffd54f', bg: 'rgba(255,213,79,0.15)',  symbol: '★' },
+    'Lethal':             { color: '#ef5350', bg: 'rgba(239,83,80,0.18)',   symbol: '💀' },
+    'Must Recharge':      { color: '#90a4ae', bg: 'rgba(144,164,174,0.15)', symbol: '⟳' },
+    'Recoil':             { color: '#ff8a65', bg: 'rgba(255,138,101,0.15)', symbol: '↩' },
+    'Rampage':            { color: '#ef5350', bg: 'rgba(239,83,80,0.15)',   symbol: '💢' },
+    'Charge':             { color: '#42a5f5', bg: 'rgba(66,165,245,0.15)',  symbol: '◉' },
+    'Shield':             { color: '#26c6da', bg: 'rgba(38,198,218,0.15)',  symbol: '🛡' },
+    'Sound Based':        { color: '#ab47bc', bg: 'rgba(171,71,188,0.15)', symbol: '♪' },
+    'Fist Based':         { color: '#ff8a65', bg: 'rgba(255,138,101,0.15)', symbol: '✊' },
+    'Ranged':             { color: '#4db6ac', bg: 'rgba(77,182,172,0.15)', symbol: '◎' },
+    'High Crit':          { color: '#ffd54f', bg: 'rgba(255,213,79,0.18)',  symbol: '⚡' },
+    'Block':              { color: '#ef9a9a', bg: 'rgba(239,154,154,0.15)', symbol: '⊗' },
+    'Switcher':           { color: '#80cbc4', bg: 'rgba(128,203,196,0.15)', symbol: '⇌' },
+    'Double Action':      { color: '#fff176', bg: 'rgba(255,241,118,0.15)', symbol: '»' },
+    'Successive Actions': { color: '#fff176', bg: 'rgba(255,241,118,0.15)', symbol: '»»' },
+    '_default':           { color: '#90a4ae', bg: 'rgba(144,164,174,0.12)', symbol: '◆' },
+  },
+  // TARGET
+  target: {
+    'All':        { color: '#ef5350', bg: 'rgba(239,83,80,0.18)',   symbol: '◉◉' },
+    'All Allies': { color: '#81c784', bg: 'rgba(129,199,132,0.18)', symbol: '◉◉' },
+    'Ally':       { color: '#81c784', bg: 'rgba(129,199,132,0.15)', symbol: '◉' },
+    'Random':     { color: '#ffb74d', bg: 'rgba(255,183,77,0.15)',  symbol: '?' },
+    'Battlefield':{ color: '#90a4ae', bg: 'rgba(144,164,174,0.15)', symbol: '◈' },
+    'Area':       { color: '#ff8a65', bg: 'rgba(255,138,101,0.15)', symbol: '◎' },
+    '_default':   { color: '#ef5350', bg: 'rgba(239,83,80,0.15)',   symbol: '▸' },
+  },
+  // WEATHER
+  weather: {
+    'Sunny':     { color: '#fdd835', bg: 'rgba(253,216,53,0.15)',  symbol: '☀' },
+    'Rain':      { color: '#42a5f5', bg: 'rgba(66,165,245,0.15)',  symbol: '🌧' },
+    'Hail':      { color: '#80deea', bg: 'rgba(128,222,234,0.15)', symbol: '🌨' },
+    'Sandstorm': { color: '#d7ccc8', bg: 'rgba(215,204,200,0.15)', symbol: '🌪' },
+    '_default':  { color: '#90a4ae', bg: 'rgba(144,164,174,0.12)', symbol: '◆' },
+  },
+};
+
+function renderIcon(ic) {
+  const type = ic.type;
+  const label = ic.label;
+  const value = ic.value;
+
+  // Helpers
+  const cfg = ICON_CONFIG;
+  let color, bg, topLine, bottomLine;
+
+  if (type === 'status') {
+    const s = cfg.status[label] || cfg.status['_default'];
+    color = s.color; bg = s.bg;
+    topLine = `${s.emoji} ${label}`;
+    bottomLine = value !== null && value !== undefined
+      ? `<span class="ic-chance">${value}× 🎲</span>` : '';
+
+  } else if (type === 'buff' || type === 'debuff') {
+    const s = cfg[type];
+    color = s.color; bg = s.bg;
+    const arrow = type === 'buff' ? '▲' : '▼';
+    const absVal = Math.abs(value);
+    topLine = label;
+    bottomLine = `<span class="ic-statval ${type}">${arrow}${absVal !== undefined && absVal !== null ? absVal : ''}</span>`;
+
+  } else if (type === 'priority') {
+    const s = cfg.priority;
+    color = s.color; bg = s.bg;
+    const sign = value >= 0 ? '+' : '';
+    topLine = 'Priority';
+    bottomLine = `<span class="ic-priorityval">${sign}${value}</span>`;
+
+  } else if (type === 'heal') {
+    const s = cfg.heal;
+    color = s.color; bg = s.bg;
+    topLine = '♥ Heal';
+    bottomLine = value !== null && value !== undefined
+      ? `<span class="ic-healval">${value} HP</span>` : '';
+
+  } else if (type === 'mechanic') {
+    const s = cfg.mechanic[label] || cfg.mechanic['_default'];
+    color = s.color; bg = s.bg;
+    topLine = `${s.symbol} ${label}`;
+    bottomLine = '';
+
+  } else if (type === 'target') {
+    const s = cfg.target[label] || cfg.target['_default'];
+    color = s.color; bg = s.bg;
+    topLine = `${s.symbol} ${label}`;
+    bottomLine = '';
+
+  } else if (type === 'weather') {
+    const s = cfg.weather[label] || cfg.weather['_default'];
+    color = s.color; bg = s.bg;
+    topLine = `${s.symbol} ${label}`;
+    bottomLine = '';
+
+  } else {
+    color = '#90a4ae'; bg = 'rgba(144,164,174,0.12)';
+    topLine = label;
+    bottomLine = value !== null && value !== undefined ? String(value) : '';
+  }
+
+  return `<div class="icon-chip icon-${type}" style="--ic-color:${color};--ic-bg:${bg}">
+    <span class="ic-main">${topLine}</span>
+    ${bottomLine ? `<span class="ic-sub">${bottomLine}</span>` : ''}
+  </div>`;
+}
+
 // ── RENDER GRID ───────────────────────────────────────────────────
 function render() {
   const grid = document.getElementById('grid');
@@ -125,11 +258,7 @@ function render() {
 
     const catLabel = { physical:'PHY', special:'SPC', status:'STA' }[m.category];
 
-    const iconsHtml = m.icons.map(ic => `
-      <div class="icon-chip ${ic.type}">
-        <span class="ic-label">${ic.label}</span>
-        <span class="ic-val">${ic.value > 0 ? '▲'+ic.value : ic.value < 0 ? '▼'+Math.abs(ic.value) : ic.value}</span>
-      </div>`).join('');
+    const iconsHtml = m.icons.map(ic => renderIcon(ic)).join('');
 
     card.innerHTML = `
       <div class="card-header" style="border-left: 4px solid ${typeColor(m.type)}">

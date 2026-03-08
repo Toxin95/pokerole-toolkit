@@ -278,6 +278,7 @@
     padding: 10px 14px;
     display: flex;
     gap: 10px;
+    align-items: flex-start;
   }
   .card-stats {
     flex: 1;
@@ -311,28 +312,71 @@
   .card-icons {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 4px;
     align-items: flex-end;
-    min-width: 52px;
+    min-width: 80px;
+    max-width: 100px;
   }
+
+  /* Base chip */
   .icon-chip {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background: rgba(255,255,255,0.08);
+    gap: 1px;
+    background: var(--ic-bg, rgba(255,255,255,0.08));
+    border: 1px solid var(--ic-color, rgba(255,255,255,0.15));
     border-radius: 6px;
-    padding: 3px 6px;
-    font-size: 0.62rem;
-    line-height: 1.2;
-    min-width: 46px;
+    padding: 3px 7px;
+    min-width: 72px;
+    max-width: 96px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
   }
-  .icon-chip .ic-label { color: var(--muted); font-size: 0.6rem; text-transform: uppercase; letter-spacing: .4px; }
-  .icon-chip .ic-val { font-weight: 700; font-size: 0.85rem; }
-  .icon-chip.buff   .ic-val { color: #81c784; }
-  .icon-chip.debuff .ic-val { color: #e57373; }
-  .icon-chip.priority .ic-val { color: #ffb74d; }
-  .icon-chip.heal   .ic-val { color: #4fc3f7; }
-  .icon-chip.status-effect .ic-val { color: #ce93d8; }
+  .icon-chip::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 3px;
+    background: var(--ic-color, #888);
+    border-radius: 3px 0 0 3px;
+  }
+
+  /* Main line (label + emoji) */
+  .ic-main {
+    color: var(--ic-color, #eaeaea);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: .2px;
+    line-height: 1.3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  /* Sub line (value, chance dice, etc.) */
+  .ic-sub {
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  /* Stat change arrow values */
+  .ic-statval.buff   { color: #81c784; }
+  .ic-statval.debuff { color: #ef9a9a; }
+
+  /* Priority value */
+  .ic-priorityval { color: #ffb74d; }
+
+  /* Heal value */
+  .ic-healval { color: #4fc3f7; }
+
+  /* Chance dice */
+  .ic-chance { color: #ffe082; font-size: 0.68rem; }
 
   .type-tag {
     display: inline-block;

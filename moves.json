@@ -30,7 +30,18 @@
       "damagePool": "Strength + 3",
       "addedEffect": "High Critical. Ranged.",
       "description": "The user calls upon her swarm and heeds them to charge against you. No matter where you run, they will surround you. Hope you are not allergic to bees.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 1,
       "nameIT": "Comandourto"
     },
@@ -57,6 +68,11 @@
       "addedEffect": "Sound Based. Roll 1 Chance Dice to reduce foe's Sp. Defense.",
       "description": "The Pokémon uses its wings or a part of its body to emit sound waves that harm and affect the target.",
       "icons": [
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Sp. Def",
           "value": -1,
@@ -102,7 +118,7 @@
       "icons": [
         {
           "label": "Strength",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -137,7 +153,13 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Successive Actions.",
       "description": "The Pokemon makes use of its claws or scythes to land as many hits as possible.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 7,
       "nameIT": "Tagliofuria"
     },
@@ -150,7 +172,13 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal.",
       "description": "The Pokémon commands its swarm to bring some healing honey.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 8,
       "nameIT": "Comandocura"
     },
@@ -163,7 +191,13 @@
       "damagePool": "Special + 1",
       "addedEffect": "Blocks. Roll 2 Dice of Damage against the foe at the end of each Round. Lasts 4 Rounds.",
       "description": "The Pokémon summons a huge swarm of bugs to prevent the foe from escaping. Sometimes the swarm may take a hit to the foe. The call extends for hundreds of yards.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 9,
       "nameIT": "Assillo"
     },
@@ -176,7 +210,13 @@
       "damagePool": "Strength + 1",
       "addedEffect": "The user restores HP equal to half the damage dealt, rounded down.",
       "description": "The user attacks a vital spot and sucks away the vitality of its foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 10,
       "nameIT": "Sanguisuga"
     },
@@ -210,9 +250,9 @@
       "description": "The Pokémon uses its strong horn(s) to pierce its foe and deal massive damage.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 12,
@@ -227,7 +267,18 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Ranged. Successive Actions.",
       "description": "The Pokemon showers its foe with stings or spikes that pierce like needles.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 13,
       "nameIT": "Missilspillo"
     },
@@ -301,13 +352,7 @@
       "damagePool": "-",
       "addedEffect": "During this Round, all damaging moves from any foe must target the User.",
       "description": "The Pokemon releases an irritating powder that annoys and enrages foes into attacking.",
-      "icons": [
-        {
-          "label": "Priority",
-          "value": 2,
-          "type": "priority"
-        }
-      ],
+      "icons": [],
       "id": 17,
       "nameIT": "Polverabbia"
     },
@@ -324,7 +369,7 @@
         {
           "label": "Confuse",
           "value": 1,
-          "type": "status-effect"
+          "type": "status"
         }
       ],
       "id": 18,
@@ -378,7 +423,13 @@
       "damagePool": "-",
       "addedEffect": "Blocks.",
       "description": "The User quietly releases a web on the field. All foes will be trapped.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 20,
       "nameIT": "Ragnatela"
     },
@@ -395,7 +446,7 @@
         {
           "label": "Flinch",
           "value": 3,
-          "type": "status-effect"
+          "type": "status"
         }
       ],
       "id": 21,
@@ -410,13 +461,7 @@
       "damagePool": "-",
       "addedEffect": "Entry Hazard. Foe Pokémon that enter the battlefield get a Dexterity Reduction. Pokemon with the Levitate ability and Flying Type Pokemon are immune to this effect.",
       "description": "The Pokémon quickly covers the arena with a sticky web, newly arrived Foes will have trouble moving with ease.",
-      "icons": [
-        {
-          "label": "Dexterity",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 22,
       "nameIT": "Rete Vischiosa"
     },
@@ -430,6 +475,11 @@
       "addedEffect": "Target All Foes in Range. Reduce the Dexterity of those affected.",
       "description": "The user shoots a silk string that ties and limits the movement of its foe.",
       "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
         {
           "label": "Dexterity",
           "value": -1,
@@ -470,7 +520,7 @@
       "icons": [
         {
           "label": "Special",
-          "value": 3,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -488,9 +538,19 @@
       "description": "The Pokémon stabs the foe with its sting, claws or spikes infused with poison.",
       "icons": [
         {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Double Action",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Poison",
           "value": 2,
-          "type": "status-effect"
+          "type": "status"
         }
       ],
       "id": 26,
@@ -505,7 +565,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "The user switches out after dealing damage, the replacement Pokémon arrives ready to fight. Roll its initiative. Switcher Move.",
       "description": "The user strikes its foe, then quickly goes back to safety while another party Pokémon takes its place.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 27,
       "nameIT": "Retromarcia"
     },
@@ -544,7 +610,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "If successful, for the next 4 Rounds the User and Allies will receive 1 less damage from Physical Attacks. This effect does not stack. If the user of this Move is at its Final Stage of Evolution, this move fails.",
       "description": "The Pokémon acts like a thug and channels its own dark aura as protection for itself and its allies.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All Allies",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 30,
       "nameIT": "Zona Buiabuia"
     },
@@ -574,7 +646,7 @@
         {
           "label": "Flinch",
           "value": 3,
-          "type": "status-effect"
+          "type": "status"
         }
       ],
       "id": 32,
@@ -589,7 +661,18 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Lethal. Target All foes in Range.",
       "description": "The Pokémon starts attacking at full force with its claws, anyone unfortunate enough to be on its path will end up severely wounded.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 33,
       "nameIT": "Vorticolpo"
     },
@@ -603,6 +686,11 @@
       "addedEffect": "Lethal. Roll 1 Chance Dice to reduce foe's Defense.",
       "description": "The Pokemon uses its fangs to viciously tear whatever it is biting.",
       "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Defense",
           "value": -1,
@@ -623,9 +711,14 @@
       "description": "The Pokemon sends a wave of dark feelings that affect those who are most vulnerable, hurting the foe and leaving it unable to act.",
       "icons": [
         {
+          "label": "Random",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Flinch",
           "value": 2,
-          "type": "status-effect"
+          "type": "status"
         }
       ],
       "id": 35,
@@ -642,9 +735,14 @@
       "description": "A portal opens and transports all foes to a world of darkness, inside they can't see or feel anything, it's like they are trapped in an eternal slumber.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
         }
       ],
       "id": 36,
@@ -688,7 +786,7 @@
       "icons": [
         {
           "label": "Sp. Def",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -704,7 +802,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Never Fails.",
       "description": "The Pokémon bows in defeat, begging for forgiveness, then backstabs its gullible foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 40,
       "nameIT": "Supplicolpo"
     },
@@ -717,7 +821,13 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Never Fail.",
       "description": "The Pokémon approaches the foe disarmingly then attacks suddenly without giving any time to react.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 41,
       "nameIT": "Finta"
     },
@@ -732,14 +842,14 @@
       "description": "The User starts flattering and admiring its opponent, it sure makes it feel good about itself but why?",
       "icons": [
         {
-          "label": "Confuse",
-          "value": 1,
-          "type": "status-effect"
-        },
-        {
           "label": "Special",
           "value": 1,
           "type": "buff"
+        },
+        {
+          "label": "Confuse",
+          "value": null,
+          "type": "status"
         }
       ],
       "id": 42,
@@ -754,7 +864,13 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Ranged. Add up to 4 Dice to the Damage Pool, depending on the held item thrown. See P. 432 for more info.",
       "description": "The user takes its held item and throws it at the opponent. You may get it back after the fight.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 43,
       "nameIT": "Lancio"
     },
@@ -806,6 +922,16 @@
       "description": "The Pokémon opens portals to attack with each one of its arms, bypassing all defenses and making it impossible to escape, however, the user's defense also gets neglected.",
       "icons": [
         {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Defense",
           "value": -1,
           "type": "debuff"
@@ -852,27 +978,27 @@
       "icons": [
         {
           "label": "Strength",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         },
         {
           "label": "Dexterity",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         },
         {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         },
         {
           "label": "Defense",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         },
         {
           "label": "Sp. Def",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -891,7 +1017,7 @@
       "icons": [
         {
           "label": "Special",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -907,13 +1033,7 @@
       "damagePool": "Special + 3",
       "addedEffect": "Roll 4 Chance Dice to Reduce foe's Accuracy.",
       "description": "The user forms a pitch black wave that hurts the foe. This darkness may remain obstructing the target's vision.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 51,
       "nameIT": "Urtoscuro"
     },
@@ -926,7 +1046,18 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Lethal. High Critical.",
       "description": "The user quickly slashes through the target as soon as it gets the chance. The intent to end the target's life is frightening.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 52,
       "nameIT": "Nottesferza"
     },
@@ -941,14 +1072,24 @@
       "description": "In a reckless action, the User charges against the foe to stop its momentum and block its incoming attack. Being so close allows the User to reach for weak spots.",
       "icons": [
         {
-          "label": "Defense",
-          "value": -2,
-          "type": "debuff"
+          "label": "Priority",
+          "value": 2,
+          "type": "priority"
         },
         {
-          "label": "Priority",
-          "value": 4,
-          "type": "priority"
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Defense",
+          "value": -1,
+          "type": "debuff"
         }
       ],
       "id": 53,
@@ -964,6 +1105,11 @@
       "addedEffect": "Reduce Foe's Strength and Special. The user switches out. The new Pokémon arrives ready to fight. Roll its Initiative. Switcher Move.",
       "description": "The User threatens the foe, leaving it too scared to pursuit the user or overwhelm the ally that just switched in the battlefield.",
       "icons": [
+        {
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Strength",
           "value": -1,
@@ -1029,7 +1175,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -1059,6 +1205,11 @@
       "addedEffect": "Sound Based. Reduce the foe's Special.",
       "description": "The Pokémon viciously snarls showing its teeth. Its menacing look will make the foe cower in fear.",
       "icons": [
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Special",
           "value": -1,
@@ -1090,13 +1241,7 @@
       "damagePool": "Strength + 3",
       "addedEffect": "This move can only be used after the Target rolls a damaging move.",
       "description": "While the foe is preparing its attack, the user takes advantage and strikes.",
-      "icons": [
-        {
-          "label": "Priority",
-          "value": 1,
-          "type": "priority"
-        }
-      ],
+      "icons": [],
       "id": 62,
       "nameIT": "Sbigoattacco"
     },
@@ -1148,7 +1293,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "The target cannot use any Sound Based Move for the rest of the scene.",
       "description": "A heinous attack to a Pokémon's throat that will leave them unable to make a sound for hours.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 66,
       "nameIT": "Colpo Infernale"
     },
@@ -1189,6 +1340,11 @@
       "description": "The Pokémon will use its tail to make a long swipe at its foes. A few cracks are heard, and the foes will limp afterwards.",
       "icons": [
         {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Strength",
           "value": -1,
           "type": "debuff"
@@ -1207,6 +1363,16 @@
       "addedEffect": "Sound Based. Target all Foes in Range. Reduce User's Defense.",
       "description": "The Pokémon rattles the scales of its armor creating a frightening noise in the area. Some of its scales fall off as a result, leaving some areas exposed.",
       "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Defense",
           "value": -1,
@@ -1279,13 +1445,13 @@
       "description": "The Pokémon calls a comet that falls from the sky to deal a brutal amount of damage. This feat demands a lot from the user.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -1305,7 +1471,7 @@
         {
           "label": "Paralyze",
           "value": 3,
-          "type": "status-effect"
+          "type": "status"
         }
       ],
       "id": 74,
@@ -1357,7 +1523,18 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Ranged. Double Action.",
       "description": "The Pokémon's head is a nest for its less evolved forms, the younglings will sometimes be used as projectiles.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Double Action",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 77,
       "nameIT": "Dragofrecce"
     },
@@ -1396,13 +1573,7 @@
       "damagePool": "2 Automatic Damage",
       "addedEffect": "Set damage.",
       "description": "A dual colored flame that always leaves the same burn marks on everything it touches.",
-      "icons": [
-        {
-          "label": "Damage",
-          "value": 2,
-          "type": "status-effect"
-        }
-      ],
+      "icons": [],
       "id": 80,
       "nameIT": "Ira di Drago"
     },
@@ -1417,14 +1588,9 @@
       "description": "The user charges rapidly against the foe. The strike may leave the target gasping for air.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Flinch",
-          "value": 2,
-          "type": "status-effect"
+          "value": 4,
+          "type": "status"
         }
       ],
       "id": 81,
@@ -1441,14 +1607,14 @@
       "description": "This powerful tail strike can knockback anyone up to 100 feet away!",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Priority",
+          "value": -6,
+          "type": "priority"
         },
         {
-          "label": "Priority",
-          "value": -1,
-          "type": "priority"
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 82,
@@ -1465,9 +1631,9 @@
       "description": "The Pokémon strikes the foe with two brutal blows.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Double Action",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 83,
@@ -1482,7 +1648,13 @@
       "damagePool": "Special + 4",
       "addedEffect": "If the Foe is under the effects of Dynamax, this Move becomes Lethal and you add 4 Extra Dice to the Damage Pool.",
       "description": "The Pokémon shoots a heavy projectile, if the foe is under the effects of the Dynamax phenomenon all the energy will concentrated and explode on the Target.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 84,
       "nameIT": "Cannone Dynamax"
     },
@@ -1497,9 +1669,14 @@
       "description": "The Pokémon shoots an incredibly powerful beam towards the sky. The energy released might keep traveling through space thousands of years later.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 85,
@@ -1514,7 +1691,18 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Rampage. Targets random foe.",
       "description": "The user awakens their primal instinct as a dragon and unleashes its uncontrollable fury, destroying everything in its path. After that, the Pokémon is left disoriented and confused.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Random",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Rampage",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 86,
       "nameIT": "Oltraggio"
     },
@@ -1529,9 +1717,9 @@
       "description": "Through a terrifying roar, Dialga bounds the forces of time on a single area, the unfortunate target will be trapped in a time warp, growing old in a matter of seconds.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 87,
@@ -1546,7 +1734,18 @@
       "damagePool": "Special + 4",
       "addedEffect": "Lethal. High Critical.",
       "description": "With a flicker of its claws, Palkia defragments the space around its foe. Those who survive rarely do preserve their original shape.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 88,
       "nameIT": "Fendispazio"
     },
@@ -1561,9 +1760,14 @@
       "description": "The Pokemon lets out a spiral current that surrounds the foes. They can't move until they free themselves from this terrible whirlwind.",
       "icons": [
         {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Flinch",
           "value": 2,
-          "type": "status-effect"
+          "type": "status"
         }
       ],
       "id": 89,
@@ -1612,12 +1816,7 @@
       "description": "Zekrom delivers a powerful tackle while discharging lightning through its body. The foe is rendered unable to move, either by the strike of the electricity.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": 2,
           "type": "status"
         }
@@ -1636,7 +1835,7 @@
       "description": "The Pokémon releases a jolt of static electricity from its fur, that makes a cute zapping sound. It's all fun and games until somebody gets paralyzed.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": null,
           "type": "status"
         }
@@ -1668,11 +1867,6 @@
       "description": "The Pokémon lets out an electric beam then uses the remaining charge to boost its power.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
           "label": "Special",
           "value": 1,
           "type": "buff"
@@ -1692,7 +1886,12 @@
       "description": "The user releases its stored electricity in all directions.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Paralyze",
           "value": 3,
           "type": "status"
         }
@@ -1712,7 +1911,7 @@
       "icons": [
         {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -1728,7 +1927,13 @@
       "damagePool": "-",
       "addedEffect": "For the Next 4 Rounds all Electric Attacks will deal 1 Extra Dice of Damage. Anyone on the ground will be cured from 'Sleep' Status.",
       "description": "The user electrifies the terrain, making it impossible to get a good night's sleep on it.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 98,
       "nameIT": "Campo Elettrico"
     },
@@ -1791,7 +1996,13 @@
       "damagePool": "Strength + 4*",
       "addedEffect": "Lethal. If the Move 'Fusion Flare' has already been used by anyone this Round, add 4 Extra Dice to the Damage Pool of this Move.",
       "description": "The Pokémon strikes with a devastating electric impact, said impact will grow larger and stronger if there's a special kind of fire nearby.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 102,
       "nameIT": "Incrotuono"
     },
@@ -1856,7 +2067,7 @@
       "description": "The Pokémon rubs its electrified cheeks against the foe, it looks very cute but it can be dangerous.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": null,
           "type": "status"
         }
@@ -1878,6 +2089,11 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 107,
@@ -1892,7 +2108,18 @@
       "damagePool": "Special + 2",
       "addedEffect": "Area Attack. The user restores HP equal to half the damage dealt to one target, rounded down.",
       "description": "The Pokemon lets go a big electric charge from its body. The charge comes back to it even bigger.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 108,
       "nameIT": "Caricaparabola"
     },
@@ -1918,7 +2145,13 @@
       "damagePool": "Strength + 4",
       "addedEffect": "Fist Based. If successful, all Normal-Type Moves of the user will be considered Electric-Type until the end of the Scene.",
       "description": "The user charges its fists with electricity, upon impact, the charge materializes into plasma that adds an electric element to all of its Normal moves.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 110,
       "nameIT": "Pugni Plasma"
     },
@@ -1931,7 +2164,13 @@
       "damagePool": "Special + 2",
       "addedEffect": "Never Fail.",
       "description": "The user quickly releases jolts of electricity that are too fast for many to react.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 111,
       "nameIT": "Ondashock"
     },
@@ -1946,7 +2185,7 @@
       "description": "The user tackles the foe, releasing a powerful spark on contact.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": 3,
           "type": "status"
         }
@@ -1965,12 +2204,22 @@
       "description": "The Pokemon commands a tremendous lightning to strike a specific point on the ground. It's quite dangerous.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
-          "label": "Paralysis",
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Rain",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Paralyze",
           "value": 3,
           "type": "status"
         }
@@ -1989,12 +2238,12 @@
       "description": "The user lands an electrified bite on foe. The direct current may affect the foe greatly.",
       "icons": [
         {
-          "label": "Flinch",
+          "label": "Paralyze",
           "value": 2,
           "type": "status"
         },
         {
-          "label": "Paralysis",
+          "label": "Flinch",
           "value": 2,
           "type": "status"
         }
@@ -2013,7 +2262,12 @@
       "description": "An Electrified punch to deal a shocking blow.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Paralyze",
           "value": 1,
           "type": "status"
         }
@@ -2032,7 +2286,7 @@
       "description": "A Small electric attack that shocks the foe and may leave it with muscular cramps. Some electric devices hit by this attack will malfunction.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": 1,
           "type": "status"
         }
@@ -2051,12 +2305,7 @@
       "description": "A tide of bright lightning streams from the floor onto the foe. The target's body will be cramped for hours.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": null,
           "type": "status"
         }
@@ -2075,7 +2324,7 @@
       "description": "A Strong electric attack that shocks and harms the foe. It can destroy most kinds of electric equipment.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": 1,
           "type": "status"
         }
@@ -2092,7 +2341,13 @@
       "damagePool": "Special + 2",
       "addedEffect": "The user switches out after dealing damage, the new Pokémon arrives ready to fight on the next Round. Switcher Move.",
       "description": "The User quickly shoots an electricity jolt, then switches places with an awaiting Pokémon partner at the speed of lightning.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 119,
       "nameIT": "Invertivolt"
     },
@@ -2107,7 +2362,12 @@
       "description": "The user surrounds itself with big bolts of electricity, then it crashes against the foe.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Paralyze",
           "value": 1,
           "type": "status"
         }
@@ -2124,7 +2384,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Recoil.",
       "description": "The Pokémon surrounds itself with wild bolts of lighting, then tackles recklessly.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 121,
       "nameIT": "Sprizzalampo"
     },
@@ -2139,12 +2405,12 @@
       "description": "The user hurls a dreadful bombardment of electric explosions. Anyone hit won't be able to move for a very long time.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": null,
           "type": "status"
         }
@@ -2201,6 +2467,11 @@
       "description": "The Pokémon showers an ally in a mist with a revitalizing aroma.",
       "icons": [
         {
+          "label": "Ally",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Defense",
           "value": 1,
           "type": "buff"
@@ -2226,7 +2497,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         },
         {
@@ -2250,7 +2521,7 @@
       "icons": [
         {
           "label": "Strength",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -2268,13 +2539,8 @@
       "description": "The Pokémon creates a magic shield to protect everyone from the bad tricks a foe might have under its sleeve. Under this shield, everyone can see dishonesty and bad intentions.",
       "icons": [
         {
-          "label": "All",
-          "value": null,
-          "type": "target"
-        },
-        {
           "label": "Priority",
-          "value": 3,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -2311,13 +2577,18 @@
       "description": "Using some frosting the Pokémon decorates their target to look bigger, more powerful and incredibly delicious!",
       "icons": [
         {
+          "label": "Ally",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Strength",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         },
         {
           "label": "Special",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -2338,6 +2609,16 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 131,
@@ -2352,7 +2633,13 @@
       "damagePool": "Special + 2",
       "addedEffect": "The User restores HP equal to half the damage dealt, rounded down.",
       "description": "The user sends a kiss with a flirty intention, the foe catches the kiss but it ends up draining the target's energy.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 132,
       "nameIT": "Assorbibacio"
     },
@@ -2365,7 +2652,13 @@
       "damagePool": "-",
       "addedEffect": "Blocks. Lasts 1 Round.",
       "description": "The user moves as if locking a door. It takes a few moments before everyone realize they are not really trapped.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 133,
       "nameIT": "Blocco Fatato"
     },
@@ -2393,13 +2686,13 @@
       "description": "A light beam pierces the battlefield, it deals devastating damage but leaves newly grown flowers instead of scorched earth. The user is left feeling very tired.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -2415,7 +2708,18 @@
       "damagePool": "-",
       "addedEffect": "One Ally. Basic Heal. If performed over Grassy Terrain this move is a Complete Heal.",
       "description": "The user creates a flower crown that heals and relaxes its wearer. Under the right conditions this move also creates a flower patch around its target.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ally",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 136,
       "nameIT": "Cura Floreale"
     },
@@ -2429,11 +2733,6 @@
       "addedEffect": "Increase the Defense of All Grass Type Pokémon on the field.",
       "description": "The Pokémon uses a mysterious power that causes flowers to bloom beneath every Grass Pokémon nearby. Flora in this field is more resilient and beautiful.",
       "icons": [
-        {
-          "label": "Defense",
-          "value": 1,
-          "type": "buff"
-        },
         {
           "label": "Defense",
           "value": 1,
@@ -2454,18 +2753,23 @@
       "description": "Through a mystical connection this Pokémon absorbs the life force of earth itself to increase its power.",
       "icons": [
         {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Dexterity",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         },
         {
           "label": "Special",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         },
         {
           "label": "Sp. Def",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -2483,9 +2787,14 @@
       "description": "By drawing energy from the Eternal Flower, the Pokémon unleashes all of its hurt. A beautiful light surrounds the area, yet the pain inside of its heart remains.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 139,
@@ -2500,7 +2809,13 @@
       "damagePool": "-",
       "addedEffect": "Creatures standing on the battlefield won't be affected by Status Ailments. Dragon Type attacks won't add their Power to the Damage Pool. Lasts 4 Rounds.",
       "description": "The user surrounds the battlefield with a mystical mist that feels protective. Mythical Pokémon find something eerie about it.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Battlefield",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 140,
       "nameIT": "Campo Nebbioso"
     },
@@ -2532,7 +2847,23 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate. If it's Night or Sunny Weather is on effect, this Move becomes a Complete Heal. If Rain/Sandstorm Weather is in effect, this Move only heals 1 HP.",
       "description": "The user gathers power from the light of the moon, the energy absorbed can heal most injuries.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        },
+        {
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Sandstorm",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 142,
       "nameIT": "Lucelunare"
     },
@@ -2545,13 +2876,7 @@
       "damagePool": "Varies",
       "addedEffect": "Damage Roll is Half of the Foe's remaining HP (up to 10) Rounded down. If the remaining HP of the foe is 1, this move fails. Ignore the foe's Defenses.",
       "description": "The forces of nature attack as if they had a will of their own. Water will try to drown you, plants will trap you, lightning will come out of nowhere and even your own body will fail you.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 143,
       "nameIT": "Ira della Natura"
     },
@@ -2565,11 +2890,6 @@
       "addedEffect": "Roll 1 Chance Dice to Reduce foe's Strength.",
       "description": "The user and the foe start a playful wrestle, it soon escalates into something not so pretty.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
         {
           "label": "Strength",
           "value": -1,
@@ -2590,12 +2910,7 @@
       "description": "The Pokémon unleashes a swirling and glittery energy that releases a pleasant aroma that soothes the body and has healing properties.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
         }
@@ -2652,11 +2967,6 @@
       "description": "The Pokémon moves towards the foe and plants a delicate kiss on its cheek, then leaves playfully. The foe struggles to know what it meant.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Confuse",
           "value": null,
           "type": "status"
@@ -2674,7 +2984,13 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Successive Actions.",
       "description": "The user quickly throws blows of open-palmed thrusts against the foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 149,
       "nameIT": "Sberletese"
     },
@@ -2687,7 +3003,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "Never Fails.",
       "description": "The user channels its aura and launches this power in the form of a sphere. The foe's aura is hit, leaving the target unscratched but deeply hurt.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 150,
       "nameIT": "Forzasfera"
     },
@@ -2752,14 +3074,14 @@
       "description": "The user throws the target 60 feet out the battlefield.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Priority",
+          "value": -6,
+          "type": "priority"
         },
         {
-          "label": "Priority",
-          "value": -1,
-          "type": "priority"
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 154,
@@ -2813,9 +3135,9 @@
       "description": "The user delivers a chop with its arms crossed trying to hit a weak spot.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 157,
@@ -2833,8 +3155,13 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 5,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 158,
@@ -2849,7 +3176,13 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Double Action.",
       "description": "The user throws two powerful kicks.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Double Action",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 159,
       "nameIT": "Doppiocalcio"
     },
@@ -2862,7 +3195,18 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Fist Based. The user restores HP equal to half the damage dealt, rounded down.",
       "description": "The Pokémon strikes with a powerful punch. Through contact, it absorbs some vital energy.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 160,
       "nameIT": "Assorbipugno"
     },
@@ -2877,9 +3221,9 @@
       "description": "A punch that hits a small pressure point. It leaves the foe disoriented.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Confuse",
@@ -2927,11 +3271,6 @@
       "description": "The user concentrates and releases a blast of energy.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Sp. Def",
           "value": -1,
           "type": "debuff"
@@ -2949,7 +3288,23 @@
       "damagePool": "Strength + 6",
       "addedEffect": "Fist Based. Charge Move. The User will flinch if it gets hit before releasing this attack.",
       "description": "A brutal punch that requires calm and concentration.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Flinch",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 165,
       "nameIT": "Centripugno"
     },
@@ -2964,7 +3319,7 @@
       "description": "A powerful open palm hit that knocks the foe away and may leave him unable to move.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": 3,
           "type": "status"
         }
@@ -2983,11 +3338,6 @@
       "description": "A mighty arm thrust that leaves the user quite tired.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
           "label": "Dexterity",
           "value": -1,
           "type": "debuff"
@@ -3005,13 +3355,7 @@
       "damagePool": "Strength + 5",
       "addedEffect": "If Accuracy Roll is unsuccessful, deal 5 Dice of Damage to the User.",
       "description": "The user lauches itself up and falls down with a brutal kick. It might hurt the user if it doesn't hit the target.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 168,
       "nameIT": "Calcinvolo"
     },
@@ -3037,7 +3381,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "High Critical.",
       "description": "A basic fighting chop that has been practiced and mastered.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 170,
       "nameIT": "Colpokarate"
     },
@@ -3066,7 +3416,7 @@
       "icons": [
         {
           "label": "Dexterity",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -3085,8 +3435,13 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 173,
@@ -3103,9 +3458,14 @@
       "description": "The Pokémon uses a mat or something similar as a shield.",
       "icons": [
         {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 174,
@@ -3122,9 +3482,14 @@
       "description": "The Pokémon will make an incredible jump to the sky, then lunge towards the foe at a staggering speed, crashing the ground upon impact. The user is left very tired.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 175,
@@ -3180,6 +3545,11 @@
       "description": "The user wraps its tentacles to immobilize the foe. Being so close enables the user to find weak spots.",
       "icons": [
         {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Defense",
           "value": -1,
           "type": "debuff"
@@ -3204,6 +3574,11 @@
       "description": "The Pokémon uses this punch to test the surface of an object. The user toughens up to deal better blows.",
       "icons": [
         {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Strength",
           "value": 1,
           "type": "buff"
@@ -3223,14 +3598,19 @@
       "description": "The user reacts instinctively and defends itself and its teamates, nullifying the efects of the fastest attacks.",
       "icons": [
         {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
         },
         {
           "label": "Priority",
-          "value": 3,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 179,
@@ -3292,11 +3672,6 @@
       "description": "The user spins in the air landing an impressive kick that may daze the target.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Flinch",
           "value": 3,
           "type": "status"
@@ -3314,7 +3689,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Ignore any Increases to the foe's Defense.",
       "description": "The user slashes its target with a mighty blade that no armor can stop.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Defense",
+          "value": 1,
+          "type": "buff"
+        }
+      ],
       "id": 184,
       "nameIT": "Spadasolenne"
     },
@@ -3353,13 +3734,7 @@
       "damagePool": "Strength + 3",
       "addedEffect": "-",
       "description": "The user attacks with an uppercut, throwing the foe skyward with lots of force.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 187,
       "nameIT": "Stramontante"
     },
@@ -3387,9 +3762,9 @@
       "description": "The user recklessly struggles with the foe to pin it to the ground.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 189,
@@ -3405,6 +3780,11 @@
       "addedEffect": "Lethal. Reduce User's Strength and Defense.",
       "description": "The Pokemon makes use of all its force to deliver a crushing strike to the foe, this demands a lot from the user.",
       "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Strength",
           "value": -1,
@@ -3430,9 +3810,9 @@
       "description": "The user throws three or more kicks, leaving the harder blow for the end.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 191,
@@ -3450,7 +3830,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -3469,8 +3849,13 @@
       "icons": [
         {
           "label": "Priority",
-          "value": -1,
+          "value": -6,
           "type": "priority"
+        },
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 193,
@@ -3485,7 +3870,13 @@
       "damagePool": "Strength + 2*",
       "addedEffect": "If the Foe is sleeping Add 2 Extra Dice to the Damage Pool. The foe Wakes up afterwards.",
       "description": "A powerful slap that makes even the laziest Pokémon be well awake.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 194,
       "nameIT": "Svegliopacca"
     },
@@ -3500,9 +3891,14 @@
       "description": "The Pokémon uses all of its power to deliver an infernal blast to the foe. The user is left exhausted.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 195,
@@ -3519,9 +3915,9 @@
       "description": "The user throws a mighty kick engulfed in fire that may leave a bad looking burn.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Burn",
@@ -3543,13 +3939,8 @@
       "description": "Reshiram surrounds itself with giant blue flame that is unleashed with an earth shattering explosion. Receiving this attack directly might competely engulf you in fire.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Burn",
-          "value": 3,
+          "value": 2,
           "type": "status"
         }
       ],
@@ -3565,7 +3956,13 @@
       "damagePool": "Special + 7",
       "addedEffect": "Lethal. After Damage is dealt, the user is no longer considered a Fire-Type for the rest of the day. If its only type was Fire, it is now considered Typeless. Fire-type Moves won't add their Power to the Damage pool of this Pokémon for the rest of the day.",
       "description": "The User unleashes all of its might through a massive blast of raging fire. Although the damage is devastating the Pokémon is left unable to produce more fire for at least a day.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 198,
       "nameIT": "Ultima Fiamma"
     },
@@ -3602,6 +3999,11 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 200,
@@ -3637,9 +4039,9 @@
       "description": "The Pokémon shoots a giant fireball that explodes on contact with the foe, blasting fire in all directions.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Burn",
@@ -3661,17 +4063,12 @@
       "description": "The user breaths fire from its mouth while biting the target.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
-          "label": "Burn",
-          "value": 1,
+          "label": "Flinch",
+          "value": 2,
           "type": "status"
         },
         {
-          "label": "Flinch",
+          "label": "Burn",
           "value": 2,
           "type": "status"
         }
@@ -3722,8 +4119,13 @@
       "description": "The User can ignite its fists for a brief moment without any danger of getting burned. The foe may not be so lucky.",
       "icons": [
         {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Burn",
-          "value": 2,
+          "value": 1,
           "type": "status"
         }
       ],
@@ -3741,9 +4143,9 @@
       "description": "The user creates a vortex of fire that remains spinning in the battlefield, trapping the foe within.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 207,
@@ -3812,7 +4214,7 @@
       "icons": [
         {
           "label": "Burn",
-          "value": 2,
+          "value": 1,
           "type": "status"
         }
       ],
@@ -3830,8 +4232,13 @@
       "description": "The user sets itself on fire, recklessly charging against the target with a brutal strike.",
       "icons": [
         {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Burn",
-          "value": 3,
+          "value": 1,
           "type": "status"
         }
       ],
@@ -3847,7 +4254,13 @@
       "damagePool": "Special + 4*",
       "addedEffect": "Lethal. If the Move 'Fusion Bolt' has already been used by anyone this Round, add 4 Extra Dice to the Damage Pool of this Move.",
       "description": "The Pokémon sets ablaze a swirling pillar upon the target, said pillar will grow taller and swirl faster if there's a special kind of charge nearby.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 213,
       "nameIT": "Incrofiamma"
     },
@@ -3878,11 +4291,6 @@
           "label": "All",
           "value": null,
           "type": "target"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
         },
         {
           "label": "Burn",
@@ -3923,13 +4331,13 @@
       "description": "The Pokémon sets the foe on fire. These flames rise up to 6 feet. A very dangerous Move.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Burn",
-          "value": 3,
+          "value": null,
           "type": "status"
         }
       ],
@@ -3947,8 +4355,13 @@
       "description": "The user shoots up bits of molten lava that fall scattered around the field.",
       "icons": [
         {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Burn",
-          "value": 1,
+          "value": 3,
           "type": "status"
         }
       ],
@@ -3966,9 +4379,9 @@
       "description": "The Pokémon shoots a fiery eruption to its foe. Unable to escape and surrounded by the unbearable heat the foe's survival is at risk.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 219,
@@ -3983,7 +4396,18 @@
       "damagePool": "Special + 6",
       "addedEffect": "Area Attack. Recoil.",
       "description": "The Pokémon has had a terrible day and has a very bad headache, try not to disturb its peace because its head feels like exploding.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 220,
       "nameIT": "Sbalorditesta"
     },
@@ -4017,13 +4441,13 @@
       "description": "A furious wave of scorching fire that will turn to ashes everything it touches, exhausting the user afterwards.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -4041,13 +4465,8 @@
       "description": "The Pokémon lights a heavy stone on fire and kicks it while it's ablaze. The hit is pretty heavy already, the fire is just for showing off.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
           "label": "Burn",
-          "value": 2,
+          "value": 1,
           "type": "status"
         }
       ],
@@ -4065,8 +4484,13 @@
       "description": "A blazing pillar of rainbow-colored flames crashes upon the foe, it burns and cleanses the evil from within. Those with a pure heart should not fear for they'll be unharmed.",
       "icons": [
         {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Burn",
-          "value": 3,
+          "value": 5,
           "type": "status"
         }
       ],
@@ -4089,8 +4513,13 @@
           "type": "target"
         },
         {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Burn",
-          "value": 2,
+          "value": 3,
           "type": "status"
         }
       ],
@@ -4109,8 +4538,18 @@
       "icons": [
         {
           "label": "Priority",
-          "value": -3,
+          "value": -6,
           "type": "priority"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 226,
@@ -4128,7 +4567,7 @@
       "icons": [
         {
           "label": "Burn",
-          "value": 1,
+          "value": null,
           "type": "status"
         }
       ],
@@ -4144,7 +4583,13 @@
       "damagePool": "-",
       "addedEffect": "Sunny Weather is activated for the next 4 Rounds.",
       "description": "The pokémon will raise the temperature along with the sun, it doesn't work at night, indoors, underground or underwater.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 228,
       "nameIT": "Giornodisole"
     },
@@ -4159,17 +4604,17 @@
       "description": "The user slams its foe with a V-Shaped flame on its forehead, upon impact, it detonates a terrible explosion and leaves the user pretty vulnerable afterwards.",
       "icons": [
         {
+          "label": "Dexterity",
+          "value": -1,
+          "type": "debuff"
+        },
+        {
           "label": "Defense",
           "value": -1,
           "type": "debuff"
         },
         {
           "label": "Sp. Def",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
-          "label": "Dexterity",
           "value": -1,
           "type": "debuff"
         }
@@ -4188,13 +4633,8 @@
       "description": "The user calls a floating ember to consume the foe.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Burn",
-          "value": 1,
+          "value": null,
           "type": "status"
         }
       ],
@@ -4223,7 +4663,13 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Never Fails.",
       "description": "The Pokémon rises up in the air towards a light source, momentarily blinding the foe, then plummets quickly to attack the opponent.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 232,
       "nameIT": "Aeroassalto"
     },
@@ -4236,7 +4682,18 @@
       "damagePool": "Special + 4",
       "addedEffect": "Lethal. High Critical.",
       "description": "The victim is trapped in a violently swirling vortex. The strong wind currents make debris fly everywhere.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 233,
       "nameIT": "Aerocolpo"
     },
@@ -4254,6 +4711,11 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 234,
@@ -4290,12 +4752,22 @@
       "icons": [
         {
           "label": "Priority",
-          "value": -3,
+          "value": -6,
           "type": "priority"
         },
         {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Burn",
-          "value": 2,
+          "value": null,
           "type": "status"
         }
       ],
@@ -4313,7 +4785,12 @@
       "description": "The Pokémon will jump 30 feet in the air before landing on top of the foe. The user won't suffer any falling damage.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Paralyze",
           "value": 3,
           "type": "status"
         }
@@ -4330,7 +4807,13 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Recoil.",
       "description": "The Pokémon flies straight at the foe at full speed, the collision might hurt both of them.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 238,
       "nameIT": "Baldeali"
     },
@@ -4415,7 +4898,7 @@
       "icons": [
         {
           "label": "Strength",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -4450,7 +4933,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Charge Move. While charging this move, the User will be out of range, with the exception of the attacks Hurricane and Thunder.",
       "description": "The user flies up high in one action, then drops and strikes in the next one. The Pokémon can fly for extremely long periods of time without getting tired.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 245,
       "nameIT": "Volo"
     },
@@ -4479,8 +4968,18 @@
       "icons": [
         {
           "label": "Accuracy",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Rain",
+          "value": null,
+          "type": "weather"
         },
         {
           "label": "Confuse",
@@ -4513,7 +5012,18 @@
       "damagePool": "Special + 4",
       "addedEffect": "Lethal. High Critical.",
       "description": "A dark wind rises, turning everything it touches into dust to be scattered until nothing remains. People, Pokémon, plants, everything fades like a distant memory.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 249,
       "nameIT": "Ali del Fato"
     },
@@ -4552,7 +5062,13 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. Until the User's next action this Pokémon will be vulnerable to Ground Type moves.",
       "description": "The Pokémon uses its action to land on the ground and relax.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 252,
       "nameIT": "Trespolo"
     },
@@ -4567,9 +5083,19 @@
       "description": "The Pokémon darts from the sky with a graceful and lethal strike, propelling with the wind, crushing the foe on the ground.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Flinch",
@@ -4591,6 +5117,11 @@
       "description": "The user carries the opponent to the sky, then drops the target from that altitude.",
       "icons": [
         {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Flinch",
           "value": null,
           "type": "status"
@@ -4611,7 +5142,7 @@
       "icons": [
         {
           "label": "Dexterity",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -4761,7 +5292,7 @@
       "description": "The user licks the foe. The saliva can numb the body of most creatures.",
       "icons": [
         {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": 3,
           "type": "status"
         }
@@ -4778,7 +5309,18 @@
       "damagePool": "Special + 4",
       "addedEffect": "Lethal. If anything on the foe's side would prevent this move from dealing damage (Pokémon Type, Abilities, Shield Moves, Weather or Barriers) ignore it. This Move cannot be Clashed.",
       "description": "A cold reflection of the moon shines upon the target, it doesn't hurt physically but those who stare directly into the light simply collapse.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 265,
       "nameIT": "Raggio d'Ombra"
     },
@@ -4806,9 +5348,9 @@
       "description": "The user enters the target's dreams to torment it.",
       "icons": [
         {
-          "label": "Damage",
-          "value": 1,
-          "type": "debuff"
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
         }
       ],
       "id": 267,
@@ -4862,7 +5404,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Charge Move. While charging this Move, other Moves will not affect the user. If the Target made a Shielding Action the shield is destroyed and won't have any effect.",
       "description": "The Pokémon disappears into a dark dimension to infiltrate even the most impenetrable defenses. It may reappear during its next action.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 269,
       "nameIT": "Spettrotuffo"
     },
@@ -4913,7 +5461,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "High Critical.",
       "description": "Claws become semi-ethereal and are able to briefly pierce armor, hide, skin and objects so it can strike the target on any weak spot.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 272,
       "nameIT": "Ombrartigli"
     },
@@ -4926,7 +5480,18 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Lethal. Charge Move. While charging this Move, other Moves will not affect the user. If the Target made a Shielding Action the shield is destroyed and won't have any effect. Damage dealt by this Move cannot be healed for 24 hrs.",
       "description": "The Pokémon dissapears into a dark dimension to strike its foe at the next opportunity. The blow will hurt the target not on their body but directly into their soul.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 273,
       "nameIT": "Oscurotuffo"
     },
@@ -4939,7 +5504,18 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Fist Based. Never Fail.",
       "description": "The Pokémon punches through its own shadow. The attack comes out from the foe's shadows as if it were a portal.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 274,
       "nameIT": "Pugnodombra"
     },
@@ -4955,7 +5531,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -4984,7 +5560,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Blocks.",
       "description": "While attacking, the user sneakily binds its foe's shadow to the ground, restricting its movement and making it unable to escape.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 277,
       "nameIT": "Cucitura d'Ombra"
     },
@@ -5023,7 +5605,13 @@
       "damagePool": "Special + 1",
       "addedEffect": "The user restores HP equal to half the damage dealt rounded down.",
       "description": "The user absorbs the vital energy out of its foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 280,
       "nameIT": "Assorbimento"
     },
@@ -5057,9 +5645,34 @@
       "description": "The Pokémon releases medicinal scents and vapors to refresh the user and its allies.",
       "icons": [
         {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Paralyze",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Frozen",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Burn",
+          "value": null,
+          "type": "status"
         }
       ],
       "id": 282,
@@ -5087,7 +5700,18 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Ranged. Successive Actions.",
       "description": "The Pokémon shoots seeds rapidly as if they were bullets.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 284,
       "nameIT": "Semitraglia"
     },
@@ -5103,7 +5727,7 @@
       "icons": [
         {
           "label": "Defense",
-          "value": 3,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -5122,7 +5746,7 @@
       "icons": [
         {
           "label": "Dexterity",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -5176,7 +5800,13 @@
       "damagePool": "-",
       "addedEffect": "Add the Grass Type to the Target's Type. (ie. Nidoran will now be 'Poison/Grass', Heracross will now be 'Bug/Fight/Grass'.) If the Pokémon already has a third type attached, replace it.",
       "description": "The user calls the forest to lay a curse upon the target, making it grow vines and vegetation around its whole body. The curse will not be easily lifted without a medium's help.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 289,
       "nameIT": "Maledizione della Foresta"
     },
@@ -5191,9 +5821,9 @@
       "description": "User roots down and calls the plants to grow in a frenzy around the foe, though it leaves the user exhausted.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 290,
@@ -5208,7 +5838,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "The user restores HP equal to half the damage dealt, rounded down.",
       "description": "The Pokémon extracts a great amount of vital energy from the foe's body.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 291,
       "nameIT": "Gigassorbimento"
     },
@@ -5236,9 +5872,9 @@
       "description": "The Pokémon chants to invoke the power of Grass. Its pledge is heard then the soil trembles and the ground crumbles as vegetation rises to grapple anyone in the field.",
       "icons": [
         {
-          "label": "Dexterity",
-          "value": -1,
-          "type": "debuff"
+          "label": "Area",
+          "value": null,
+          "type": "target"
         },
         {
           "label": "Dexterity",
@@ -5260,9 +5896,9 @@
       "description": "The user plays a beautiful and soothing melody that lulls the target into a peaceful sleep.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Sleep",
@@ -5286,7 +5922,7 @@
         {
           "label": "Heal",
           "value": 1,
-          "type": "buff"
+          "type": "heal"
         }
       ],
       "id": 295,
@@ -5302,6 +5938,11 @@
       "addedEffect": "Ranged. Reduce the Foe's Defense.",
       "description": "The Pokémon rises on top of its foe and drops an apple on their head. The foe proceeds to eat the apple, distracting it from the fight.",
       "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Defense",
           "value": -1,
@@ -5320,7 +5961,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "The user restores HP equal to half the damage dealt, rounded down.",
       "description": "The user rams the foe and absorbs some of its vital energy with its horns.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 297,
       "nameIT": "Legnicorno"
     },
@@ -5337,7 +5984,7 @@
         {
           "label": "Heal",
           "value": 1,
-          "type": "buff"
+          "type": "heal"
         }
       ],
       "id": 298,
@@ -5352,7 +5999,18 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Lethal. High Critical.",
       "description": "The Pokémon uses the sharp leaves on its body to cut through the foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 299,
       "nameIT": "Fendifoglia"
     },
@@ -5367,13 +6025,8 @@
       "description": "A furious storm of sharp leaves swirls and pierces the target. The user is left exhausted.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -5389,18 +6042,7 @@
       "damagePool": "Special + 2",
       "addedEffect": "Roll 5 Chance Dice to Reduce the Foe's Accuracy.",
       "description": "A bush worth of sharp leaves swirls around the foe making it harder for it to aim attacks properly.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 301,
       "nameIT": "Vorticerba"
     },
@@ -5413,7 +6055,13 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Ranged.",
       "description": "The user throws leaf darts towards its foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 302,
       "nameIT": "Fogliame"
     },
@@ -5430,12 +6078,7 @@
         {
           "label": "Heal",
           "value": 1,
-          "type": "buff"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "type": "heal"
         }
       ],
       "id": 303,
@@ -5450,7 +6093,13 @@
       "damagePool": "Special + 2",
       "addedEffect": "Never Fail.",
       "description": "The user sends out a floating leaf that will pursuit the target until it hits.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 304,
       "nameIT": "Fogliamagica"
     },
@@ -5463,7 +6112,13 @@
       "damagePool": "Special + 2",
       "addedEffect": "The user restores HP equal to half the damage dealt, rounded down.",
       "description": "The user absorbs a big amount of vital energy from the target.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 305,
       "nameIT": "Megassorbimento"
     },
@@ -5495,7 +6150,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Area Attack.",
       "description": "The Pokémon showers the battlefield with a raging blizzard of petals and leaves, anyone close to the user will suffer the consecuences.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 307,
       "nameIT": "Fiortempesta"
     },
@@ -5508,7 +6169,18 @@
       "damagePool": "Special + 5",
       "addedEffect": "Rampage. Targets Random foe.",
       "description": "The Pokémon starts swirling petals around in a true display of nature's power, the petals are guided by the wind to strike the foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Random",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Rampage",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 308,
       "nameIT": "Petalodanza"
     },
@@ -5521,13 +6193,7 @@
       "damagePool": "Strength + 5",
       "addedEffect": "-",
       "description": "The Pokémon violently lashes the foe with its vines or a part of its body, acting as a powerful whip.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 309,
       "nameIT": "Vigorcolpo"
     },
@@ -5545,6 +6211,16 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 310,
@@ -5559,13 +6235,7 @@
       "damagePool": "Strength + 3",
       "addedEffect": "At the end of the Round, Roll 1 Die of Damage to the foe. Restore 1 HP to the user for every damage dealt this way. If the user of this Move is at its Final Stage of Evolution, this move fails.",
       "description": "From a magical bean, the user grows a cute stalk that will attach itself to the nearest target. Once it ingrains, it will grow and grow and grow until it reaches the sky.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 311,
       "nameIT": "Bombafrush"
     },
@@ -5578,7 +6248,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Ranged.",
       "description": "The user throws a big seed that explodes on contact with the foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 312,
       "nameIT": "Semebomba"
     },
@@ -5593,8 +6269,13 @@
       "description": "Shaymin releases an explosion of pollen and seeds that the foe cannot shake off, leaving it vulnerable. Over time, these seeds will grow into gigantic trees of life.",
       "icons": [
         {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Sp. Def",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -5611,11 +6292,6 @@
       "addedEffect": "Put the Target to Sleep.",
       "description": "The user scatters powder around, anyone who comes in contact with it will fall asleep.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
         {
           "label": "Sleep",
           "value": null,
@@ -5647,7 +6323,28 @@
       "damagePool": "Special + 5",
       "addedEffect": "Charge Move. If there is a Sunny Weather, you skip this Move's Charge action. If performed under Rain, Sandstorm or Hail Weather, this Move takes two actions to Charge.",
       "description": "The user focuses the sunlight it has absorbed into a powerful and devastating beam of light.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Hail",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Sandstorm",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 316,
       "nameIT": "Solarraggio"
     },
@@ -5660,7 +6357,28 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Charge Move. If there is a Sunny Weather, you skip this Move's Charge action. If performed under Rain, Sandstorm or Hail Weather, this Move takes two actions to Charge.",
       "description": "The Pokémon focuses the sunlight on its sharp leaves, then releases the energy with a shattering blow.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Hail",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Sandstorm",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 317,
       "nameIT": "Lama Solare"
     },
@@ -5676,8 +6394,18 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 3,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 318,
@@ -5714,8 +6442,8 @@
       "icons": [
         {
           "label": "Heal",
-          "value": null,
-          "type": "buff"
+          "value": 1,
+          "type": "heal"
         },
         {
           "label": "Strength",
@@ -5737,12 +6465,7 @@
       "description": "A blow of dust that paralyzes the target on the spot and cramps its muscles.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
-          "label": "Paralysis",
+          "label": "Paralyze",
           "value": null,
           "type": "status"
         }
@@ -5759,7 +6482,23 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate. If Sunny Weather is on effect, this Move becomes a Complete Heal. If Rain/Sandstorm Weather is in effect, this Move only heals 1 HP.",
       "description": "The Pokémon uses the sunlight as energy to regain its vitality.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        },
+        {
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Sandstorm",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 322,
       "nameIT": "Sintesi"
     },
@@ -5804,7 +6543,13 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Recoil.",
       "description": "The Pokémon recklessly slams the foe with a part of its rugged body, the user also gets hurt in the process.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 325,
       "nameIT": "Mazzuolegno"
     },
@@ -5832,11 +6577,6 @@
       "description": "The user hits the target with a bone, the smack may leave a bump on the target's head.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Flinch",
           "value": 2,
           "type": "status"
@@ -5856,9 +6596,9 @@
       "description": "The user quickly strikes the foe with a bone, one blow after another.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 328,
@@ -5875,9 +6615,14 @@
       "description": "The Pokemon throws a bone to hit the foe. The bone returns like a boomerang, striking a second time.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Double Action",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 329,
@@ -5893,6 +6638,11 @@
       "addedEffect": "Area Attack. Reduce the Dexterity of those affected.",
       "description": "The user stomps and tramples the place, breaking stones, trees and everything nearby.",
       "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
         {
           "label": "Dexterity",
           "value": -1,
@@ -5911,7 +6661,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Charge Move. While charging this move, the User will be out of range. Can be hit by Earthquake, Magnitude or a similar Move.",
       "description": "The user digs a tunnel on the ground and attacks while coming out from below.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 331,
       "nameIT": "Fossa"
     },
@@ -5924,7 +6680,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "High Critical.",
       "description": "The user rotates its body imitating a drill and crashes against the foe. This attack may pierce through walls and floors with ease and great precision.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 332,
       "nameIT": "Giravvita"
     },
@@ -5956,7 +6718,18 @@
       "damagePool": "Strength + 4",
       "addedEffect": "Area Attack. Ranged.",
       "description": "The Pokémon focuses its energy into shaking the ground, everyone around will be thrown like a rag doll.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 334,
       "nameIT": "Terremoto"
     },
@@ -5971,9 +6744,14 @@
       "description": "The user tears the ground apart in a monstrous display of force, if the foe falls through the fissure it might need a rescue team to get it out.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -5,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 335,
@@ -6006,6 +6784,16 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 337,
@@ -6033,18 +6821,7 @@
       "damagePool": "Special + 2",
       "addedEffect": "Roll 3 Chance Dice to Reduce the Foe's Accuracy.",
       "description": "The Pokémon shoots a ball made of mud that bursts on the target, some mud may get on its eyes.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 339,
       "nameIT": "Pantanobomba"
     },
@@ -6076,13 +6853,7 @@
       "damagePool": "Special + 1",
       "addedEffect": "Reduce the foe's Accuracy.",
       "description": "The user hurls some mud to the face of the foe, leaving it unable to see clearly.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 341,
       "nameIT": "Fangosberla"
     },
@@ -6110,14 +6881,14 @@
       "description": "Giant blades emerge from the earth with every step of the user. If you fall into them, they are almost impossible to survive.",
       "icons": [
         {
-          "label": "All",
+          "label": "Lethal",
           "value": null,
-          "type": "target"
+          "type": "mechanic"
         },
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 343,
@@ -6156,13 +6927,7 @@
       "damagePool": "-",
       "addedEffect": "The Foe gets 1 success reduced from all its Accuracy Rolls.",
       "description": "The user shoots some sand into the opponent's eyes.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 345,
       "nameIT": "Turbosabbia"
     },
@@ -6177,9 +6942,14 @@
       "description": "The Pokémon creates a shifting sand pit around the foe, leaving it unable to escape.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 346,
@@ -6194,7 +6964,18 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If performed under Sandstorm weather, this Move is a Complete Heal.",
       "description": "The Pokémon gathers the sand around itself to restore its body to shape.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        },
+        {
+          "label": "Sandstorm",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 347,
       "nameIT": "Sabbiaccumulo"
     },
@@ -6238,6 +7019,16 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 350,
@@ -6257,6 +7048,16 @@
           "label": "All",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 351,
@@ -6292,14 +7093,14 @@
       "description": "Aurora lights and hail spin around the Pokémon and its Allies, deflecting attacks.",
       "icons": [
         {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
         },
         {
-          "label": "Damage",
-          "value": -1,
-          "type": "buff"
+          "label": "Hail",
+          "value": null,
+          "type": "weather"
         }
       ],
       "id": 353,
@@ -6317,7 +7118,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": -4,
+          "value": -6,
           "type": "priority"
         }
       ],
@@ -6340,9 +7141,14 @@
           "type": "target"
         },
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Hail",
+          "value": null,
+          "type": "weather"
         },
         {
           "label": "Frozen",
@@ -6377,14 +7183,24 @@
       "description": "The user appears to become a block of ice, then it releases itself from the ice with a devastating discharge. The exploding ice shards and the lightning fly all over the battlefield.",
       "icons": [
         {
-          "label": "Paralysis",
-          "value": 3,
-          "type": "status"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Paralyze",
+          "value": 3,
+          "type": "status"
         }
       ],
       "id": 357,
@@ -6399,13 +7215,7 @@
       "damagePool": "Special + 3",
       "addedEffect": "If successful, remove all Increased or Reduced Attributes and Traits the Foe may have. If the User of this Move is at its Final Stage of Evolution, this move fails.",
       "description": "The user touches its foe while playing 'Freeze!', surprisingly, the foe becomes frozen on a block of ice. Once they realize they were just playing pretend the ice disolves into haze.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 358,
       "nameIT": "Scricchiagelo"
     },
@@ -6418,13 +7228,7 @@
       "damagePool": "Special + 2",
       "addedEffect": "This Move is always a Critical Hit and it gets the proper bonus for it.",
       "description": "The user shoots a gelid breath against the target that sends a chill through the spine. The sudden change of temperature can bring anyone to its knees.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 359,
       "nameIT": "Alitogelido"
     },
@@ -6444,6 +7248,11 @@
           "type": "target"
         },
         {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Dexterity",
           "value": -1,
           "type": "debuff"
@@ -6461,7 +7270,13 @@
       "damagePool": "-",
       "addedEffect": "Hail Weather is activated for the next 4 Rounds.",
       "description": "The user summons a hailstorm that will stay on the battlefield for some time.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Hail",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 361,
       "nameIT": "Grandine"
     },
@@ -6489,9 +7304,9 @@
       "description": "The user curls into a snowball, rolling against the foe. The ball grows bigger as it rolls.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 363,
@@ -6527,14 +7342,24 @@
       "description": "The user appears to become a block of ice, then it releases itself from the ice with a devastating explosion. The exploding ice shards and fire blow all over the battlefield.",
       "icons": [
         {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Burn",
           "value": 3,
           "type": "status"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
         }
       ],
       "id": 365,
@@ -6551,17 +7376,12 @@
       "description": "The user bites the foe and releases a gelid breath through its mouth.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
-          "label": "Flinch",
+          "label": "Frozen",
           "value": 2,
           "type": "status"
         },
         {
-          "label": "Frozen",
+          "label": "Flinch",
           "value": 2,
           "type": "status"
         }
@@ -6579,11 +7399,6 @@
       "addedEffect": "Reduce User's Dexterity.",
       "description": "The Pokémon uses its powerful gelid arms and strikes the foe with a swing motion.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
         {
           "label": "Dexterity",
           "value": -1,
@@ -6603,6 +7418,11 @@
       "addedEffect": "Fist Based. Roll 1 Chance Dice to Freeze the foe.",
       "description": "The Pokémon delivers a strike covered in ice. The user's hands can freeze anything they touch.",
       "icons": [
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Frozen",
           "value": 1,
@@ -6624,8 +7444,13 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 369,
@@ -6641,11 +7466,6 @@
       "addedEffect": "Roll 3 Chance Dice to Flinch the Foe.",
       "description": "The user drops a big icicle over the foe, the impact may leave the opponent dazed.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
         {
           "label": "Flinch",
           "value": 3,
@@ -6664,7 +7484,18 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Ranged. Successive Actions.",
       "description": "The user launches a wave of small but pointy icicles towards the target.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 371,
       "nameIT": "Gelolancia"
     },
@@ -6703,7 +7534,7 @@
       "description": "The user cloaks itself and its allies within a cold mist with mystic properties. It may conceal whoever is nearby.",
       "icons": [
         {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
         }
@@ -6746,9 +7577,9 @@
       "description": "The user freezes the foe from the inside out. Victims of this attack will need urgent medical attention.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -5,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 375,
@@ -6790,7 +7621,7 @@
       "icons": [
         {
           "label": "Defense",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -6809,7 +7640,7 @@
       "icons": [
         {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -6828,7 +7659,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 4,
+          "value": 2,
           "type": "priority"
         },
         {
@@ -6849,13 +7680,7 @@
       "damagePool": "Special + 5",
       "addedEffect": "The user must eat something before using this Move.",
       "description": "The user lets out a horrible belch on the target. The air contains toxins that deal a terrible damage.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 380,
       "nameIT": "Rutto"
     },
@@ -6868,7 +7693,13 @@
       "damagePool": "Special + 2",
       "addedEffect": "Never Fails. Reset all Increased or Reduced Attributes on the Foe.",
       "description": "The user sucks all gases to clear away all impurities. The target is left feeling hurt, but light headed.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 381,
       "nameIT": "Pulifumo"
     },
@@ -6912,6 +7743,11 @@
       "description": "The Pokémon drenches poison into its pincers to slash the enemy in a brutal way.",
       "icons": [
         {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Poison",
           "value": 1,
           "type": "status"
@@ -6944,9 +7780,9 @@
       "description": "The Pokémon shoots a stream of corrosive sludge made with the most toxic substances it can produce. Just inhaling the scent can make you feel very sick.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Poison",
@@ -6971,6 +7807,11 @@
           "label": "Poison+",
           "value": 5,
           "type": "status"
+        },
+        {
+          "label": "Poison",
+          "value": 5,
+          "type": "status"
         }
       ],
       "id": 386,
@@ -6990,11 +7831,6 @@
           "label": "All",
           "value": null,
           "type": "target"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
         },
         {
           "label": "Poison",
@@ -7035,11 +7871,6 @@
       "description": "The user scatters a small cloud of venomous dust that immediately causes coughing and fever.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
           "label": "Poison",
           "value": null,
           "type": "status"
@@ -7059,6 +7890,11 @@
       "description": "The user shoots a small sting that injects venom into the foe.",
       "icons": [
         {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Poison",
           "value": 3,
           "type": "status"
@@ -7077,6 +7913,11 @@
       "addedEffect": "High Critical. Roll 1 Chance Dice to Poison the Foe.",
       "description": "The tail of this Pokémon is sharp like a blade, it attacks with slashing movements and may release some poison through it.",
       "icons": [
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Poison",
           "value": 1,
@@ -7099,7 +7940,7 @@
         {
           "label": "Heal",
           "value": 1,
-          "type": "buff"
+          "type": "heal"
         }
       ],
       "id": 392,
@@ -7154,6 +7995,11 @@
       "description": "The Pokémon creates a large wave of watery ooze that soaks everything around. The smell is really unpleasant.",
       "icons": [
         {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Poison",
           "value": 1,
           "type": "status"
@@ -7172,11 +8018,6 @@
       "addedEffect": "Roll 4 Chance Dice to Poison the Foe.",
       "description": "The target is attacked with a discharge of filthy gases.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
         {
           "label": "Poison",
           "value": 4,
@@ -7197,12 +8038,12 @@
       "description": "With a disgusting diet and training, the user learns how to turn its fluids into a deadly toxin.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Poison+",
+          "value": null,
+          "type": "status"
         },
         {
-          "label": "Poison+",
+          "label": "Poison",
           "value": null,
           "type": "status"
         }
@@ -7227,7 +8068,7 @@
         },
         {
           "label": "Poison",
-          "value": null,
+          "value": 1,
           "type": "status"
         }
       ],
@@ -7287,6 +8128,11 @@
           "label": "Dexterity",
           "value": -1,
           "type": "debuff"
+        },
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
         }
       ],
       "id": 400,
@@ -7301,7 +8147,13 @@
       "damagePool": "Special + 2*",
       "addedEffect": "If the Foe is already poisoned, add 2 Extra Dice to the Damage Pool.",
       "description": "The Pokémon shoots a special kind of toxin that reacts violently if the foe is already weakened with poison.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 401,
       "nameIT": "Velenoshock"
     },
@@ -7317,7 +8169,7 @@
       "icons": [
         {
           "label": "Dexterity",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -7335,9 +8187,9 @@
       "description": "The user teleports, switching its place with someone.",
       "icons": [
         {
-          "label": "1",
+          "label": "Switcher",
           "value": null,
-          "type": "target"
+          "type": "mechanic"
         }
       ],
       "id": 403,
@@ -7355,7 +8207,7 @@
       "icons": [
         {
           "label": "Sp. Def",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -7374,7 +8226,7 @@
       "icons": [
         {
           "label": "Defense",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -7392,12 +8244,12 @@
       "description": "The user quietly calms its spirit to strengthen its mind and body.",
       "icons": [
         {
-          "label": "Sp. Def",
+          "label": "Special",
           "value": 1,
           "type": "buff"
         },
         {
-          "label": "Special",
+          "label": "Sp. Def",
           "value": 1,
           "type": "buff"
         }
@@ -7435,12 +8287,12 @@
       "description": "The user absorbs power from space. This Pokemon glows faintly with energy afterwards.",
       "icons": [
         {
-          "label": "Sp. Def",
+          "label": "Defense",
           "value": 1,
           "type": "buff"
         },
         {
-          "label": "Defense",
+          "label": "Sp. Def",
           "value": 1,
           "type": "buff"
         }
@@ -7457,7 +8309,18 @@
       "damagePool": "Special + 4",
       "addedEffect": "The user restores HP equal to half the damage dealt, rounded down. The target must be asleep, this move will fail otherwise.",
       "description": "The user eats the dreams of a sleeping target. When the foe wakes up, it will feel weak and empty.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        },
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 409,
       "nameIT": "Mangiasogni"
     },
@@ -7489,7 +8352,13 @@
       "damagePool": "Special + 5",
       "addedEffect": "Strikes at the end of the next Round. It bypasses any Shield Move and cover. If the target retires or switches out from battle, the damage will be dealt to the next opponent or to one of its allies.",
       "description": "The Pokémon foresees something terrible happening to the target. It may see images from its own future without any risk.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 411,
       "nameIT": "Divinazione"
     },
@@ -7502,7 +8371,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "If successful, for the next 4 Rounds the User and Allies will receive 1 less damage from Special Attacks. This effect does not stack. If the user of this Move is at its Final Stage of Evolution, this move fails.",
       "description": "The user surrounds itself with a glamorous light, releasing it as a psychic blast, the soft glowing particles remain in the field protecting its fabulousness.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All Allies",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 412,
       "nameIT": "Auraswoosh"
     },
@@ -7569,9 +8444,14 @@
       "description": "The user emits a pulse of energy that heals the wounds of its allies.",
       "icons": [
         {
-          "label": "1",
+          "label": "Ally",
           "value": null,
           "type": "target"
+        },
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
         }
       ],
       "id": 417,
@@ -7588,7 +8468,7 @@
       "description": "The power of ultimate love and sacrifice. The user wishes to completely heal all injuries, diseases and ailments to save someone's life at the cost of one's own health.",
       "icons": [
         {
-          "label": "1",
+          "label": "Ally",
           "value": null,
           "type": "target"
         }
@@ -7637,7 +8517,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "Ignore Defenses. Never Miss. This Move Bypasses the effects of any Shield Move effect on the foe.",
       "description": "The user knows the laws of physics bind it from being in many places at once and forbid it from occupying the same space as other bodies. It just disregards their authority.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 421,
       "nameIT": "Forodimensionale"
     },
@@ -7651,11 +8537,6 @@
       "addedEffect": "Put the target to sleep. Dark-Type Pokémon are affected by this move.",
       "description": "Employ a hypnotic suggestion to make the target feel drowsy and fall into a deep slumber. Works better on a target that is not in danger.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -4,
-          "type": "debuff"
-        },
         {
           "label": "Sleep",
           "value": null,
@@ -7700,13 +8581,7 @@
       "damagePool": "-",
       "addedEffect": "The Foe gets 1 success reduced from all its Accuracy Rolls.",
       "description": "A basic psychic power to exert force on objects. You can touch, move, press and affect simple objects to create distractions.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 425,
       "nameIT": "Cinèsi"
     },
@@ -7721,14 +8596,9 @@
       "description": "The user manifests its mental power on the world, creating walls and floors of light that help prevent the passing of energies.",
       "icons": [
         {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
-        },
-        {
-          "label": "Damage",
-          "value": -1,
-          "type": "buff"
         }
       ],
       "id": 426,
@@ -7743,13 +8613,7 @@
       "damagePool": "-",
       "addedEffect": "The user Faints. One fallen Ally regains conciousness, has its HP fully restored and all Status Ailments healed. If the Ally was not in-battle, it is called out and ready to fight.",
       "description": "The moon shines at the darkest hours, reflecting the sun's lifebringer light on those who fell into the night, taking pity on their lost souls.",
-      "icons": [
-        {
-          "label": "1",
-          "value": null,
-          "type": "target"
-        }
-      ],
+      "icons": [],
       "id": 427,
       "nameIT": "Lunardanza"
     },
@@ -7784,7 +8648,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 4,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -7942,7 +8806,18 @@
       "damagePool": "Special + 6",
       "addedEffect": "Lethal. Must Recharge.",
       "description": "Through a prism, the user shoots a concentrated laser beam that pierces everything that comes in contact with it. The effort leaves the user mentally exhausted.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 440,
       "nameIT": "Prismalaser"
     },
@@ -8006,7 +8881,13 @@
       "damagePool": "-",
       "addedEffect": "For the next 4 Rounds, all Psychic Attacks will deal 1 Extra Dice of Damage. No Pokémon on the ground can use moves with increased Priority.",
       "description": "The arena becomes radiated by psychic waves. Everyone begins to think slowly due to the buzz in their heads, making all tasks take more time.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Priority",
+          "value": 2,
+          "type": "priority"
+        }
+      ],
       "id": 444,
       "nameIT": "Campo Psichico"
     },
@@ -8021,13 +8902,13 @@
       "description": "The pokémon releases an explosion of all of its concentrated psychic power in a devastating explosion, afterwards the user will be extremely tired.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -8043,7 +8924,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "High Critical.",
       "description": "Create blades of psychic energy to tear down foes.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 446,
       "nameIT": "Psicotaglio"
     },
@@ -8110,14 +8997,9 @@
       "description": "The user manifests its mental power on the world, creating invisible walls and floors that prevent the passing of objects.",
       "icons": [
         {
-          "label": "All",
+          "label": "All Allies",
           "value": null,
           "type": "target"
-        },
-        {
-          "label": "Damage",
-          "value": -1,
-          "type": "buff"
         }
       ],
       "id": 451,
@@ -8203,7 +9085,23 @@
       "damagePool": "Special + 5",
       "addedEffect": "Sound Based. Area Attack. Choose a Type (Fire, Poison, Steel, etc.) This move only affects those with that Type.",
       "description": "The user vibrates with any particular energy Type he chooses. All nearby creatures and objects of that Type are hurt.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 457,
       "nameIT": "Sincrumore"
     },
@@ -8216,7 +9114,13 @@
       "damagePool": "-",
       "addedEffect": "All attacks against the target have 'Never Fail'. The target is immune to Ground Moves. Lasts 2 Rounds.",
       "description": "The user can manipulate objects and creatures with his mind. Pokémon and humans become easier to hit because their movements are restrained.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 458,
       "nameIT": "Telecinesi"
     },
@@ -8283,11 +9187,6 @@
       "description": "The user focuses its will on its head to strike with a headbutt.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
           "label": "Flinch",
           "value": 3,
           "type": "status"
@@ -8305,13 +9204,7 @@
       "damagePool": "-",
       "addedEffect": "Increase a Random Attribute. If this Move is used again, the previous Attribute modifier is removed.",
       "description": "The user starts pushing its pressure points, releasing the energy that was stored in its body.",
-      "icons": [
-        {
-          "label": "Random",
-          "value": 1,
-          "type": "buff"
-        }
-      ],
+      "icons": [],
       "id": 464,
       "nameIT": "Acupressione"
     },
@@ -8350,13 +9243,7 @@
       "damagePool": "-",
       "addedEffect": "If Successful, Target is now In Love. This Move fails if Target is from same gender as the User or genderless.",
       "description": "The user makes use of its good looks and attitude to infatuate its foe.",
-      "icons": [
-        {
-          "label": "Love",
-          "value": null,
-          "type": "status"
-        }
-      ],
+      "icons": [],
       "id": 467,
       "nameIT": "Attrazione"
     },
@@ -8371,9 +9258,14 @@
       "description": "The Pokémon Throws many round objects at the target, one after the other.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 468,
@@ -8388,7 +9280,13 @@
       "damagePool": "-",
       "addedEffect": "Switcher Move. User switches out with another Pokémon. Any Attribute increase on the user is passed on the next Pokémon. The user can't increase its Attributes again until the end of the scene.",
       "description": "The user stores part of its power on a twig or a stick, anyone who touch the item will receive its might.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 469,
       "nameIT": "Staffetta"
     },
@@ -8404,7 +9302,7 @@
       "icons": [
         {
           "label": "Strength",
-          "value": 3,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -8448,9 +9346,9 @@
       "description": "The Pokémon uses its body to bind the foe, restraining and squeezing it.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 473,
@@ -8465,7 +9363,13 @@
       "damagePool": "-",
       "addedEffect": "Blocks.",
       "description": "The user moves swiftly, blocking the escape routes of the foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 474,
       "nameIT": "Blocco"
     },
@@ -8497,7 +9401,13 @@
       "damagePool": "Special + 6",
       "addedEffect": "Area. Sound Based.",
       "description": "The user creates an explosive sound that deafens everyone in the battlefield.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 476,
       "nameIT": "Ondaboato"
     },
@@ -8525,8 +9435,13 @@
       "description": "The Pokémon shows off its attractiveness and even flirts with the opponents, those who fall for its charms can't focus on the battle.",
       "icons": [
         {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Special",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -8555,7 +9470,18 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Successive Actions. Fist Based.",
       "description": "The user throws a quick series of punches at the foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 480,
       "nameIT": "Cometapugno"
     },
@@ -8587,7 +9513,13 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Block. Roll 2 Dice of Damage against the foe at the end of each Round. Lasts 4 Rounds.",
       "description": "The Pokémon uses its body to hold and constrict the foe. It won't let go easily.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 482,
       "nameIT": "Limitazione"
     },
@@ -8668,7 +9600,7 @@
       "icons": [
         {
           "label": "Defense",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -8684,7 +9616,13 @@
       "damagePool": "Strength + 1*",
       "addedEffect": "Lethal. If the foe has a Base HP higher than 3, add 1 Die to the Damage pool for every exceeding point. Up to 9 Dice may be added this way.",
       "description": "The Pokémon grips the foe and starts crushing it. Small targets are difficult to grasp but larger bodies will not be released until they break.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 489,
       "nameIT": "Sbriciolmano"
     },
@@ -8744,6 +9682,11 @@
       "description": "A swift punch to the jaw that spins the target and may leave it quite dizzy and disoriented.",
       "icons": [
         {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Confuse",
           "value": 2,
           "type": "status"
@@ -8763,9 +9706,9 @@
       "description": "The Pokémon uses the classic \"One-Two\" to attack the foe.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Double Action",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 494,
@@ -8782,9 +9725,9 @@
       "description": "The user attacks its foe with two or more slaps in the face.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 495,
@@ -8812,7 +9755,13 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Recoil.",
       "description": "The user recklessly slams its foe to deal a lot of damage, but it may also hurt itself in the process.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 497,
       "nameIT": "Sdoppiatore"
     },
@@ -8825,7 +9774,13 @@
       "damagePool": "Special + 2*",
       "addedEffect": "Sound Based. This Move can be used many times in the same Round. Add 1 Extra Die to the Damage pool of this move for every consecutive time you use it. Up to 8 Dice might be added this way. Reset this effect if the user performs another move, evasion or clash.",
       "description": "The user shouts loudly and the echo answers back, it will yell louder every time the echo talks back.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 498,
       "nameIT": "Echeggiavoce"
     },
@@ -8840,9 +9795,9 @@
       "description": "The user throws a big egg with great force against its foe.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 499,
@@ -8860,7 +9815,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 3,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -8892,8 +9847,18 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 5,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 502,
@@ -8921,7 +9886,18 @@
       "damagePool": "Strength + 10",
       "addedEffect": "After the damage is dealt the user faints. Lethal. Area Attack.",
       "description": "The user focuses on exploding its body, the explosion deals a massive wave of damage. A very dangerous move.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 504,
       "nameIT": "Esplosione"
     },
@@ -8953,7 +9929,23 @@
       "damagePool": "Strength + 3 (or +6)",
       "addedEffect": "If the User's got a Status Ailment (Paralysis, Poison, Burn, etc.) Add 3 Extra Dice to the Damage pool.",
       "description": "The Pokémon will make an upfront attack, if the user is suffering the attack will be stronger.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Paralyze",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Burn",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 506,
       "nameIT": "Facciata"
     },
@@ -8968,14 +9960,14 @@
       "description": "While still preparing for battle, the user will suddenly attack the foe.",
       "icons": [
         {
+          "label": "Priority",
+          "value": 2,
+          "type": "priority"
+        },
+        {
           "label": "Flinch",
           "value": null,
           "type": "status"
-        },
-        {
-          "label": "Priority",
-          "value": 1,
-          "type": "priority"
         }
       ],
       "id": 507,
@@ -9035,13 +10027,7 @@
       "damagePool": "-",
       "addedEffect": "The Foe gets 1 success reduced from all its Accuracy Rolls.",
       "description": "The user suddenly emits a blinding light around its body, dazing its opponent in the process.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 511,
       "nameIT": "Flash"
     },
@@ -9054,7 +10040,13 @@
       "damagePool": "-",
       "addedEffect": "All of the user's Damage Moves now have \"High Critical\". This effects lasts until the end of the scene or if the user is removed from battle.",
       "description": "The Pokémon's energy is raised to make all strikes much more precise.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 512,
       "nameIT": "Focalenergia"
     },
@@ -9070,7 +10062,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 5,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -9114,9 +10106,9 @@
       "description": "The Pokémon goes at it with everything its got in a rather disordered way.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 516,
@@ -9133,9 +10125,9 @@
       "description": "The user swiftly uses its claws to strike the foe multiple times.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 517,
@@ -9152,9 +10144,14 @@
       "description": "The Pokémon strikes with a brutal force using all its body. The impact leaves the user somewhat stunned.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 518,
@@ -9170,11 +10167,6 @@
       "addedEffect": "Paralyze the foe.",
       "description": "The Pokémon uses its intimidating glare to paralyze the foe with sheer terror.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
         {
           "label": "Paralyze",
           "value": null,
@@ -9194,6 +10186,16 @@
       "addedEffect": "All Foes in Range. Reduce the foe's Strength. Sound Based.",
       "description": "Either by a menacing attitude or cute demeanor, the foe will be unsure about attacking the user with full force.",
       "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Strength",
           "value": -1,
@@ -9238,9 +10240,9 @@
       "description": "The Pokémon uses the sharpest part of its body to almost snap the neck of its foe. It is a devastating attack. The foe must be lucky to get out of it alive.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -5,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 522,
@@ -9274,7 +10276,13 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Recoil.",
       "description": "The Pokémon clashes against the foe using its head as a boulder.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 524,
       "nameIT": "Ricciolata"
     },
@@ -9306,7 +10314,18 @@
       "damagePool": "-",
       "addedEffect": "Cure the User and allies suffering from Status Conditions, they don't need to be on the battlefield to get this effect. Sound Based.",
       "description": "The Pokémon chimes a magical bell, legend says the soothing sound has healing properties.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All Allies",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 526,
       "nameIT": "Rintoccasana"
     },
@@ -9322,7 +10341,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 5,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -9366,9 +10385,9 @@
       "description": "The user stabs the target with a horn used like a drill, the foe is often left in a critical condition. A move to be wary of.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -5,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 530,
@@ -9404,9 +10423,14 @@
       "description": "The Pokémon casts an incredible beam that leaves a giant trail of destruction behind. The user is left exhausted.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 532,
@@ -9440,7 +10464,18 @@
       "damagePool": "Special + 3",
       "addedEffect": "Target All Foes in Range. Sound Based.",
       "description": "The user emits a horrible echoing sound that could burst the ears.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 534,
       "nameIT": "Granvoce"
     },
@@ -9494,6 +10529,11 @@
       "description": "A vicious glare that will make any opponent doubt its own strength in battle.",
       "icons": [
         {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Defense",
           "value": -1,
           "type": "debuff"
@@ -9543,7 +10583,13 @@
       "damagePool": "-",
       "addedEffect": "User and Allies in range can Re-roll one un-successful Die from all their rolls until the end of the scene. If an opponent would land a Critical Hit, it doesn't. Out of battle, good things happen at Storyteller's Discretion.",
       "description": "The user chants an incantation to the skies, the beautiful performance grants this Pokémon and its allies divine protection.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All Allies",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 541,
       "nameIT": "Fortuncanto"
     },
@@ -9559,7 +10605,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -9575,7 +10621,13 @@
       "damagePool": "-",
       "addedEffect": "Blocks.",
       "description": "The Pokémon gives a menacing look that freezes the foe on the spot with intense fear.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 543,
       "nameIT": "Malosguardo"
     },
@@ -9588,13 +10640,7 @@
       "damagePool": "Strength + 5",
       "addedEffect": "-",
       "description": "The Pokémon throws a mega powered kick to the foe's face.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 544,
       "nameIT": "Megacalcio"
     },
@@ -9607,13 +10653,7 @@
       "damagePool": "Strength + 3",
       "addedEffect": "-",
       "description": "The Pokémon throws a mega potent hook towards the foe's face.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 545,
       "nameIT": "Megapugno"
     },
@@ -9652,7 +10692,13 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate.",
       "description": "The Pokémon drinks a glass of its own milk, the rich taste and nutrients revitalize it.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 548,
       "nameIT": "Buonlatte"
     },
@@ -9691,7 +10737,23 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate. If Sunny Weather is on effect, this Move becomes a Complete Heal. If Rain/Sandstorm Weather is in effect, or it's night, or you are indoors/underground this Move only heals 1 HP.",
       "description": "The sun shines brightly on the Pokémon and makes it feel rejuvenated like early in the morning.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        },
+        {
+          "label": "Sunny",
+          "value": null,
+          "type": "weather"
+        },
+        {
+          "label": "Sandstorm",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 551,
       "nameIT": "Mattindoro"
     },
@@ -9717,7 +10779,13 @@
       "damagePool": "Strength + 3",
       "addedEffect": "User loses its held berry. Ranged. See Natural Gift on p.432 for more info.",
       "description": "The user throws its berry at the foe, the results can be quite surprising.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 553,
       "nameIT": "Dononaturale"
     },
@@ -9793,7 +10861,13 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Ranged. At the end of the battle give Money to the Trainer Equal to its Rank: Starter/Beginner - $20.00, Amateur - $50.00, Ace - $75.00, Pro - $100.00.",
       "description": "This move grants good fortune, making it more likely to get more money after each battle.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 558,
       "nameIT": "Giornopaga"
     },
@@ -9806,7 +10880,13 @@
       "damagePool": "-",
       "addedEffect": "After three rounds, if any Pokémon who heard the song is not removed from battle, it will receive its remaining HP as damage. Sound Based.",
       "description": "A song of mourning and despair that resonates on the minds of anyone who listens. Makes you feel like you are on your death bed.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 559,
       "nameIT": "Ultimocanto"
     },
@@ -9851,13 +10931,7 @@
       "damagePool": "-",
       "addedEffect": "Roll dice with a 50-50 chance of dealing 2 set damage to the target or recovering 2 HP to the target.",
       "description": "The user approaches its foe and gives it a lovely present that may be nice or may be a prank.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 562,
       "nameIT": "Regalino"
     },
@@ -9873,8 +10947,13 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 5,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 563,
@@ -9905,7 +10984,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -9959,7 +11038,23 @@
       "damagePool": "Special + 3",
       "addedEffect": "High Critical. All Foes in Range. Charge.",
       "description": "A sharp wind current is unleashed against anyone standing against this Pokémon.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 568,
       "nameIT": "Ventagliente"
     },
@@ -9972,7 +11067,13 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate.",
       "description": "The Pokémon concentrates on restoring its own cells faster than anything imaginable.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 569,
       "nameIT": "Ripresa"
     },
@@ -10011,7 +11112,23 @@
       "damagePool": "-",
       "addedEffect": "The user cures itself from Poison, Burn or Paralysis.",
       "description": "The Pokémon takes a few seconds to cool down and get back in the game.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Paralyze",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Burn",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 572,
       "nameIT": "Rinfrescata"
     },
@@ -10026,8 +11143,13 @@
       "description": "The user sings and dances to a melody so beautiful you won't notice you were crying while listening to it.",
       "icons": [
         {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Sleep",
-          "value": 1,
+          "value": null,
           "type": "status"
         }
       ],
@@ -10087,6 +11209,11 @@
           "label": "Priority",
           "value": -6,
           "type": "priority"
+        },
+        {
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 577,
@@ -10102,11 +11229,6 @@
       "addedEffect": "Roll 2 Chance Dice to Confuse the foe. Outside of battle, it may be used to climb with ease.",
       "description": "The user climbs on top of the foe. This may be confusing for some Pokémon.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
         {
           "label": "Confuse",
           "value": 2,
@@ -10125,7 +11247,13 @@
       "damagePool": "Special + 2*",
       "addedEffect": "Sound Based. If the user and an ally are able to use Round at the same time, both may choose to do it at the same time. If they do, add 3 Extra Dice to the Damage Pool of both Pokémon.",
       "description": "The user attacks the foe with a song, if a teammate joins the song the attack will be stronger.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 579,
       "nameIT": "Coro"
     },
@@ -10138,7 +11266,33 @@
       "damagePool": "-",
       "addedEffect": "For the next 4 Rounds User an Allies are immune to Status Ailments (Paralysis, Burn, Poison, Freeze, Sleep). Status Ailments previously inflicted remain.",
       "description": "The Pokémon creates an energy shield that protects everyone from harm.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Paralyze",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Frozen",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Poison",
+          "value": null,
+          "type": "status"
+        },
+        {
+          "label": "Burn",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 580,
       "nameIT": "Salvaguardia"
     },
@@ -10154,7 +11308,7 @@
       "icons": [
         {
           "label": "Dexterity",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -10185,8 +11339,13 @@
       "description": "The user disrupts the fighting stance of its foe by sending a sharp sound to the foe's ears.",
       "icons": [
         {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Defense",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -10250,27 +11409,27 @@
       "icons": [
         {
           "label": "Strength",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         },
         {
           "label": "Dexterity",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         },
         {
           "label": "Special",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         },
         {
           "label": "Defense",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         },
         {
           "label": "Sp. Def",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -10301,9 +11460,9 @@
       "description": "With a charming song, the user lulls its foe to sleep.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Sleep",
@@ -10338,6 +11497,11 @@
       "description": "The Pokémon withdraws to its shell then charges against the foe.",
       "icons": [
         {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Defense",
           "value": 1,
           "type": "buff"
@@ -10355,7 +11519,13 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate.",
       "description": "The Pokémon gets lazy and loafs around instead of fighting. This makes up for a short rest.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 592,
       "nameIT": "Pigro"
     },
@@ -10368,13 +11538,7 @@
       "damagePool": "Strength + 3",
       "addedEffect": "-",
       "description": "The user slams the foe with its tail, vines, etc. to deal a decent amount of damage.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 593,
       "nameIT": "Schianto"
     },
@@ -10387,7 +11551,18 @@
       "damagePool": "Strength + 3",
       "addedEffect": "High Critical. Lethal.",
       "description": "Using parts of its body as a blade the Pokémon pierces and tears the foe with a vicious force.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 594,
       "nameIT": "Lacerazione"
     },
@@ -10400,7 +11575,13 @@
       "damagePool": "Varies",
       "addedEffect": "While this Pokémon is asleep, it may use one of its Moves at random.",
       "description": "After falling asleep, the Pokémon is still dreaming about the fight.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 595,
       "nameIT": "Sonnolalia"
     },
@@ -10413,7 +11594,13 @@
       "damagePool": "Strength + 3*",
       "addedEffect": "If the foe is Paralyzed, add 2 Extra Dice to the Damage pool of this Move. After dealing damage, cure foe's Paralysis.",
       "description": "The Pokémon throws some volatile salts onto the foe's face, a paralyzed Pokémon will get a strong smell.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Paralyze",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 596,
       "nameIT": "Maniereforti"
     },
@@ -10426,13 +11613,7 @@
       "damagePool": "-",
       "addedEffect": "The Foe gets 1 success reduced from all its Accuracy Rolls.",
       "description": "The user covers its foe with a cloud of smoke. Some Pokémon hide inside this screen while others use it as cover to escape.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 597,
       "nameIT": "Muro di Fumo"
     },
@@ -10446,6 +11627,11 @@
       "addedEffect": "This move can only be used if the user is asleep. Roll 3 Chance Dice to Flinch the foe.",
       "description": "After falling asleep the user lets out a powerful snore, disrupting any focus the foe had.",
       "icons": [
+        {
+          "label": "Sleep",
+          "value": 3,
+          "type": "status"
+        },
         {
           "label": "Flinch",
           "value": 3,
@@ -10464,7 +11650,13 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate.",
       "description": "The user boils a freshly layed egg and restores Health with the energy stored within.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 599,
       "nameIT": "Covauova"
     },
@@ -10477,13 +11669,7 @@
       "damagePool": "-",
       "addedEffect": "This Move always inflicts 1 damage.",
       "description": "The Pokémon attacks with a small destructive shock that can go through armor, thick hide or walls to deal some damage.",
-      "icons": [
-        {
-          "label": "Damage",
-          "value": 1,
-          "type": "buff"
-        }
-      ],
+      "icons": [],
       "id": 600,
       "nameIT": "Sonicboom"
     },
@@ -10496,7 +11682,18 @@
       "damagePool": "Strength + 1",
       "addedEffect": "Ranged. Successive Actions.",
       "description": "The Pokémon shoots a wave of pointy projectiles at the foe.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 601,
       "nameIT": "Sparalance"
     },
@@ -10537,8 +11734,13 @@
       "description": "The user points a focused light onto one of its allies as if it were on a stage, the ally can't help but catch everyone's attention into itself.",
       "icons": [
         {
+          "label": "Ally",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Priority",
-          "value": 3,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -10613,7 +11815,7 @@
       "icons": [
         {
           "label": "Defense",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -10642,13 +11844,7 @@
       "damagePool": "Varies",
       "addedEffect": "Add Dice to the Damage Pool of this Move equal to Half of the foe's remaining HP. Up to 10 Dice may be added this way. Ignore the foe's Defenses.",
       "description": "The Pokémon jumps at the foe to crush it with an awful bite.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 610,
       "nameIT": "Superzanna"
     },
@@ -10662,11 +11858,6 @@
       "addedEffect": "Confuse the foe.",
       "description": "The Pokémon emits a series of ultrasonic waves that make the foe dizzy and disoriented.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
-        },
         {
           "label": "Confuse",
           "value": null,
@@ -10688,13 +11879,8 @@
       "icons": [
         {
           "label": "Strength",
-          "value": 2,
+          "value": 1,
           "type": "buff"
-        },
-        {
-          "label": "Confuse",
-          "value": null,
-          "type": "status"
         }
       ],
       "id": 612,
@@ -10709,23 +11895,7 @@
       "damagePool": "-",
       "addedEffect": "Must have previously used the Move \"Stockpile\". If successful, spend 1 Will point to activate. Heal up to 2 Damage from the User. Loses the effects of \"Stockpile\". The Pokémon must rest an hour before using this Move again.",
       "description": "The Pokémon swallows the energy she was storing to restore some damage, it recovers its normal size afterwards.",
-      "icons": [
-        {
-          "label": "Heal",
-          "value": 2,
-          "type": "buff"
-        },
-        {
-          "label": "Defense",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
-          "label": "Sp. Def",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 613,
       "nameIT": "Introenergia"
     },
@@ -10738,7 +11908,13 @@
       "damagePool": "-",
       "addedEffect": "All Foes in Range. Those Affected cannot Evade Moves performed by the user. Outside of Battle, it will attract wild Pokémon.",
       "description": "The Pokémon releases an aroma that its enemies will love.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 614,
       "nameIT": "Profumino"
     },
@@ -10751,7 +11927,18 @@
       "damagePool": "Special + 2",
       "addedEffect": "Never Fail. All foes in range.",
       "description": "The user shoots a star shaped light beam that hits the target at blinding speed.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 615,
       "nameIT": "Comete"
     },
@@ -10767,7 +11954,7 @@
       "icons": [
         {
           "label": "Strength",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -10798,9 +11985,9 @@
       "description": "The Pokémon slaps the foe's face with its strong tail.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 618,
@@ -10816,6 +12003,11 @@
       "addedEffect": "All foes in range. Reduce the foe's Defense.",
       "description": "The Pokémon moves its tail in such a cute way that the foe will easily let its guard down.",
       "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
         {
           "label": "Defense",
           "value": -1,
@@ -10836,9 +12028,9 @@
       "description": "The Pokémon recklessly grapples the foe to smash it on the ground.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 620,
@@ -10890,7 +12082,13 @@
       "damagePool": "Special + 5",
       "addedEffect": "Lethal. If Genesect is performing this Move, this Move's type may change to: Fire, Ice, Water, or Electric depending on the Driver it has as Held Item.",
       "description": "A laser briefly beams away from the Pokémon, whatever it hits explodes a second later. This move can be modified with the right programing of a computer.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 623,
       "nameIT": "Tecnobotto"
     },
@@ -10903,13 +12101,7 @@
       "damagePool": "-",
       "addedEffect": "Area Move. Inflict Confusion on those affected.",
       "description": "The user starts dancing around with woobly movements. Friends and foes will get dizzy by trying to follow it.",
-      "icons": [
-        {
-          "label": "Confuse",
-          "value": null,
-          "type": "status"
-        }
-      ],
+      "icons": [],
       "id": 624,
       "nameIT": "Strampadanza"
     },
@@ -10922,7 +12114,18 @@
       "damagePool": "Strength + 5",
       "addedEffect": "Target Random Foe. Rampage.",
       "description": "The Pokémon rampages and starts to attack and destroy everything on its path.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Random",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Rampage",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 625,
       "nameIT": "Colpo"
     },
@@ -10974,17 +12177,12 @@
       "description": "The user shoots three beams. Each one is charged with a different kind of energy.",
       "icons": [
         {
-          "label": "Burn",
-          "value": 2,
-          "type": "status"
-        },
-        {
           "label": "Frozen",
           "value": 2,
           "type": "status"
         },
         {
-          "label": "Paralyze",
+          "label": "Burn",
           "value": 2,
           "type": "status"
         }
@@ -11014,7 +12212,18 @@
       "damagePool": "Special + 3",
       "addedEffect": "Target Random foe. Everyone on the field is immune to Sleep until the end of the Round. If someone had the Sleep Status, heal it.",
       "description": "The Pokémon shouts and screams and squeaks so hard the noise really hurts the ears. Nobody could get a full night of sleep with all that ruckus.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Random",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Sleep",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 630,
       "nameIT": "Baraonda"
     },
@@ -11053,7 +12262,13 @@
       "damagePool": "Special + 2*",
       "addedEffect": "If there is a weather condition on the field, add 2 Extra Dice to the Damage Pool. This Move's type will change according to the Weather: Sun/Fire, Rain/Water, Hail/Ice, Sand/Rock, Wind/Flying.",
       "description": "The user creates a ball of energy that will use the climate around it to grow in size and power.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Hail",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 633,
       "nameIT": "Palla Clima"
     },
@@ -11071,6 +12286,11 @@
           "label": "Priority",
           "value": -6,
           "type": "priority"
+        },
+        {
+          "label": "Switcher",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 634,
@@ -11085,7 +12305,13 @@
       "damagePool": "-",
       "addedEffect": "Basic Heal. If successful, spend 1 Will point to activate. This Move has its effect at the beginning of the Next Round.",
       "description": "The Pokémon makes a wish with all its might and somehow it becomes true.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": 1,
+          "type": "heal"
+        }
+      ],
       "id": 635,
       "nameIT": "Desiderio"
     },
@@ -11124,9 +12350,9 @@
       "description": "The Pokémon traps its foe with its body or vines, causing some damage.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 637,
@@ -11176,7 +12402,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -11233,8 +12459,18 @@
       "description": "The Pokémon summons a storm of diamonds over the field, these diamonds also serve as barriers the user can take cover into.",
       "icons": [
         {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Defense",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -11252,9 +12488,9 @@
       "description": "The user charges head first to attack the foe, the strike is devastating for both.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 643,
@@ -11284,9 +12520,14 @@
       "description": "The Pokémon shoots and throws small rock pebbles that burst into tiny pieces as they touch the foe.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 645,
@@ -11304,7 +12545,7 @@
       "icons": [
         {
           "label": "Dexterity",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -11322,9 +12563,14 @@
       "description": "The Pokémon creates a slide of falling rocks against its foes that may leave them crushed below the rubble.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Flinch",
@@ -11346,9 +12592,9 @@
       "description": "The user picks up a rock or pebble and throws it at the foe.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 648,
@@ -11365,9 +12611,9 @@
       "description": "The Pokémon covers the foe in gravel and rocks, leaving it unable to move freely.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Dexterity",
@@ -11389,9 +12635,19 @@
       "description": "The user shoots a huge boulder as if it were a cannon ball that can even go through thick walls. This, however, requires a lot of energy from the user.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 650,
@@ -11408,9 +12664,9 @@
       "description": "The user curls up into a ball and starts rolling towards its foe, trampling everything in its way.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 651,
@@ -11425,7 +12681,13 @@
       "damagePool": "-",
       "addedEffect": "Sandstorm Weather is activated for the next 4 Rounds.",
       "description": "The Pokemon casts a fierce wind that carries millions of rough sand particles.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Sandstorm",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 652,
       "nameIT": "Terrempesta"
     },
@@ -11438,7 +12700,13 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Ranged. Remove the foe's Immunity to Ground-Type Attacks.",
       "description": "The user hurls a projectile, usually a heavy rock that sends the foe down to the ground, leaving it unable to take off the ground afterwards.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 653,
       "nameIT": "Abbattimento"
     },
@@ -11466,9 +12734,19 @@
       "description": "The user hurls sharp stones at the foe. The speed and weight of the stones deals a severe amount of damage.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 655,
@@ -11504,9 +12782,19 @@
       "description": "The Pokémon uses its whole body to provide coverage and protection to its allies against an incoming attack.",
       "icons": [
         {
+          "label": "All Allies",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Priority",
-          "value": 3,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 657,
@@ -11521,7 +12809,18 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Ranged. Blocks.",
       "description": "The Pokémon hurls an anchor towards its foe and entangles it with seaweed, the anchor drags the foe down so it cannot escape.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 658,
       "nameIT": "Colpo d'Ancora"
     },
@@ -11537,7 +12836,7 @@
       "icons": [
         {
           "label": "Dexterity",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -11553,7 +12852,13 @@
       "damagePool": "Strength + 4*",
       "addedEffect": "If the Foe is under the effects of Dynamax, this Move becomes Lethal and you add 4 Extra Dice to the Damage Pool.",
       "description": "The Pokémon becomes a giant energy shield that tramples everything on its wake. If the foe is under the effects of the Dynamax phenomenon all its energy will be swept away.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 660,
       "nameIT": "Colpo Maestoso"
     },
@@ -11566,7 +12871,13 @@
       "damagePool": "Strength + 4*",
       "addedEffect": "If the Foe is under the effects of Dynamax, this Move becomes Lethal and you add 4 Extra Dice to the Damage Pool.",
       "description": "The Pokémon becomes a giant sword with a razor-sharp blade. If the foe is under the effects of the Dynamax phenomenon all its energy will be slashed to bits.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 661,
       "nameIT": "Taglio Maestoso"
     },
@@ -11582,8 +12893,13 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 662,
@@ -11598,7 +12914,13 @@
       "damagePool": "Special + 6",
       "addedEffect": "Strikes at the end of the Round after the next. Bypass Shield Moves and Cover. If the target retires or switches out from battle, the damage will be dealt to the next opponent or to one of its allies. Extra effects may be added at Storyteller's Discretion.",
       "description": "Be careful what you wish for, this Pokémon will read your most intimate wishes and make them come true in very twisted ways.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 663,
       "nameIT": "Obbliderio"
     },
@@ -11651,9 +12973,9 @@
       "description": "The user traps the foe between its gears and crushes it with two painful grinds.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Double Action",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 666,
@@ -11721,7 +13043,7 @@
       "icons": [
         {
           "label": "Defense",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -11758,11 +13080,6 @@
       "description": "The user hits the foe with its hardened tail. The target is left vulnerable against subsequent attacks.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -3,
-          "type": "debuff"
-        },
-        {
           "label": "Defense",
           "value": -1,
           "type": "debuff"
@@ -11783,12 +13100,12 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 3,
+          "value": 2,
           "type": "priority"
         },
         {
           "label": "Strength",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -11804,7 +13121,18 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Ranged. Never Fails.",
       "description": "The Pokémon hurls a metal bomb that is attracted to the target like a magnet. The moment it touches the foe, it will explode.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 674,
       "nameIT": "Bombagnete"
     },
@@ -11832,11 +13160,6 @@
       "description": "The Pokémon attacks using its sharp claws, the friction may leave them even sharper.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
-        {
           "label": "Strength",
           "value": 1,
           "type": "buff"
@@ -11856,8 +13179,13 @@
       "description": "The user produces a horrible noise that impedes the foe from focusing on the fight, leaving it vulnerable to attacks.",
       "icons": [
         {
+          "label": "Sound Based",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
           "label": "Sp. Def",
-          "value": -2,
+          "value": -1,
           "type": "debuff"
         }
       ],
@@ -11875,9 +13203,9 @@
       "description": "The user charges with a strong fist and strikes like a meteor.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Fist Based",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Strength",
@@ -11898,11 +13226,6 @@
       "addedEffect": "Roll 3 Chance Dice to Confuse the foe.",
       "description": "The user dazes the foe with a beam of light. Those who have experienced it describe it as: \"Being in a mirror labyrinth\".",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
         {
           "label": "Confuse",
           "value": 3,
@@ -11929,7 +13252,7 @@
         },
         {
           "label": "Dexterity",
-          "value": 2,
+          "value": 1,
           "type": "buff"
         }
       ],
@@ -11945,7 +13268,18 @@
       "damagePool": "Strength + 3",
       "addedEffect": "Lethal. Never Fail.",
       "description": "The user stabs the foe using one of its sharp horns with astounding precision, the resulting wound will be very deep and must be treated immediately.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Never Fail",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 681,
       "nameIT": "Sottilcorno"
     },
@@ -11958,7 +13292,13 @@
       "damagePool": "Special + 6",
       "addedEffect": "Recoil.",
       "description": "A concentrated ray of light that it's capable of melting even the thickest steel plates. Unfortunately the user will also have trouble handling this power.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Recoil",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 682,
       "nameIT": "Raggio d'Acciaio"
     },
@@ -11972,11 +13312,6 @@
       "addedEffect": "Roll 1 Chance Dice to Increase the User's Defense.",
       "description": "The Pokémon uses its sharp feathers as if they were razors.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
         {
           "label": "Defense",
           "value": 1,
@@ -11995,7 +13330,13 @@
       "damagePool": "Strength + 4",
       "addedEffect": "If anything on the foe's side would prevent this move from dealing damage (Pokémon Type, Abilities, Shield Moves, Weather or Barriers) ignore it. This Move cannot be Clashed.",
       "description": "You suddenly stop your tracks as you see a bright and blinding light coming towards you at great speed. You did not see what hit you and then it's all darkness.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Shield",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 684,
       "nameIT": "Astrocarica"
     },
@@ -12011,7 +13352,7 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
         }
       ],
@@ -12031,7 +13372,7 @@
         {
           "label": "Heal",
           "value": 1,
-          "type": "buff"
+          "type": "heal"
         }
       ],
       "id": 686,
@@ -12047,11 +13388,6 @@
       "addedEffect": "Roll 3 Chance Dice to Flinch the foe.",
       "description": "The user swings its tail as if it were a vicious wave in a raging storm.",
       "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        },
         {
           "label": "Flinch",
           "value": 3,
@@ -12070,7 +13406,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "The user restores HP equal to half the damage dealt, rounded down. If the user of this Move is at its Final Stage of Evolution, this move fails.",
       "description": "The User shoots bubbles at its target, the bubbles fill up with fresh water upon contact and bounce back towards the user. Should you drink the water inside? Who cares? It's fun!",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Heal",
+          "value": "1/2",
+          "type": "heal"
+        }
+      ],
       "id": 688,
       "nameIT": "Bollaslurp"
     },
@@ -12097,6 +13439,11 @@
       "addedEffect": "Target All Foes in Range. Roll 1 Chance Die to reduce the Dexterity of those affected.",
       "description": "A spray of bubbles flies around the enemies, some of the bubbles stick to their bodies hindering their movement.",
       "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        },
         {
           "label": "Dexterity",
           "value": -1,
@@ -12136,9 +13483,9 @@
       "description": "The user traps and crushes the opponent using its thick and sturdy shell.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 692,
@@ -12155,9 +13502,9 @@
       "description": "A large pincer strikes with the power of a hammer. The demolition power is incredible.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 693,
@@ -12172,7 +13519,13 @@
       "damagePool": "Strength + 2",
       "addedEffect": "Charge Move. While charging this move, the User will be out of range. Allows the Pokémon to swim into Deep Waters.",
       "description": "The user submerges into the water and continues diving at an insane speed.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Charge",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 694,
       "nameIT": "Sub"
     },
@@ -12200,9 +13553,9 @@
       "description": "The Pokémon blasts the foe with a water surge that could bring down a house. The user needs to rest afterwards.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Must Recharge",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 696,
@@ -12217,13 +13570,7 @@
       "damagePool": "Special + 5",
       "addedEffect": "-",
       "description": "The user builds up pressure inside its body and then releases a tremendous amount of water at the target.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 697,
       "nameIT": "Idropompa"
     },
@@ -12238,9 +13585,14 @@
       "description": "The User creates a fresh-water dew that makes it and its allies full of energy.",
       "icons": [
         {
+          "label": "All Allies",
+          "value": null,
+          "type": "target"
+        },
+        {
           "label": "Heal",
           "value": 1,
-          "type": "buff"
+          "type": "heal"
         }
       ],
       "id": 698,
@@ -12256,6 +13608,11 @@
       "addedEffect": "Lethal. Roll 2 Chance Dice to Reduce the Foe's Defense.",
       "description": "The Pokémon gets close to its foe then strikes while bursting a full-force blast of pressurized water, the water may cut or dent through the foe's armor.",
       "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        },
         {
           "label": "Defense",
           "value": -1,
@@ -12276,14 +13633,9 @@
       "description": "The user fills its mouth with dirt and spits a torrent of mud at the foes. This mud may get in the eyes of the enemies.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "All",
+          "value": null,
+          "type": "target"
         }
       ],
       "id": 700,
@@ -12298,18 +13650,7 @@
       "damagePool": "Special + 2",
       "addedEffect": "Roll 5 Chance Dice to Reduce the foe's Accuracy.",
       "description": "The user sprays ink at the target's face to obstruct its vision.",
-      "icons": [
-        {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
-        },
-        {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
-        }
-      ],
+      "icons": [],
       "id": 701,
       "nameIT": "Octazooka"
     },
@@ -12324,9 +13665,9 @@
       "description": "The Pokémon sends a giant pulse underwater that creates a chain reaction and causes water to move in large streams. It is believed that all water on the sea moves thanks to this.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 702,
@@ -12341,7 +13682,13 @@
       "damagePool": "-",
       "addedEffect": "Rain Weather is activated for the next 4 Rounds.",
       "description": "The user performs a curious mystic dance that summons a heavy rainfall.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Rain",
+          "value": null,
+          "type": "weather"
+        }
+      ],
       "id": 703,
       "nameIT": "Pioggiadanza"
     },
@@ -12392,7 +13739,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "High Critical. Ignore effects from Moves or Abilities that would prevent this Move from targeting a foe.",
       "description": "The user shoots a piercing water jet with incredible precision.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "High Crit",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 706,
       "nameIT": "Tiromirato"
     },
@@ -12418,7 +13771,18 @@
       "damagePool": "Special + 3",
       "addedEffect": "Area Attack. If an affected Pokémon had any of the Burn Status Conditions, heal it instead of dealing damage.",
       "description": "The Pokémon sings a beautiful melody, the song comes out as a sparkling fountain, bursting upon impact and quenching any fire on its path.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        },
+        {
+          "label": "Burn",
+          "value": null,
+          "type": "status"
+        }
+      ],
       "id": 708,
       "nameIT": "Canto Effimero"
     },
@@ -12452,9 +13816,9 @@
       "description": "In less than a second, the sound of steam boiling over a raging engine thunders through the ears of the foe before it is shot through the sky by a scalding geyser.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -1,
-          "type": "debuff"
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
         },
         {
           "label": "Burn",
@@ -12474,7 +13838,13 @@
       "damagePool": "Special + 3",
       "addedEffect": "Area Attack.",
       "description": "A giant wave of water sweeps the area while the user swims on top of it.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Area",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 711,
       "nameIT": "Surf"
     },
@@ -12535,8 +13905,18 @@
       "icons": [
         {
           "label": "Priority",
-          "value": 1,
+          "value": 2,
           "type": "priority"
+        },
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        },
+        {
+          "label": "Successive Actions",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 715,
@@ -12564,7 +13944,13 @@
       "damagePool": "Special + 6*",
       "addedEffect": "All Foes in Range. Remove 1 Dice of Damage for every missing HP of the User. Up to 5 Dice may be reduced this way.",
       "description": "The Pokémon builds up an amazing pressure and releases a huge columnar vortex of water that could even reach the clouds.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "All",
+          "value": null,
+          "type": "target"
+        }
+      ],
       "id": 717,
       "nameIT": "Zampillo"
     },
@@ -12598,9 +13984,9 @@
       "description": "Trap the foe inside a violent swirling whirlpool that make the foe unable to escape the battle.",
       "icons": [
         {
-          "label": "Accuracy",
-          "value": -2,
-          "type": "debuff"
+          "label": "Block",
+          "value": null,
+          "type": "mechanic"
         }
       ],
       "id": 719,
@@ -12673,7 +14059,13 @@
       "damagePool": "None",
       "addedEffect": "The user will provide cover to the target from Ranged attacks and is more likely to be hit by close-range attacks. The level of Cover the user provides will depend of its size.",
       "description": "A protective maneuver where the user shields an ally from incoming ranged fire.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Ranged",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 724,
       "nameIT": "Copri un Alleato"
     },
@@ -12686,7 +14078,13 @@
       "damagePool": "None",
       "addedEffect": "The User applies CPR and/or first aid to an unconscious Ally. Target won't receive Lethal Damage each hour anymore. Each Lethal Damage on the Ally reduces 1 Success to the Accuracy Pool of this Maneuver.",
       "description": "A first aid maneuver to stabilize a fallen ally and prevent further lethal damage.",
-      "icons": [],
+      "icons": [
+        {
+          "label": "Lethal",
+          "value": null,
+          "type": "mechanic"
+        }
+      ],
       "id": 725,
       "nameIT": "Stabilizza un Alleato"
     },
