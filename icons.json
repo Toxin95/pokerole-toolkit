@@ -1,0 +1,160 @@
+{
+  "iconCategories": [
+
+    {
+      "id": "category",
+      "name": "Category Icon",
+      "description": "Indicates the move category. Physical moves are resisted by Defense and are close range (unless Ranged). Special moves are resisted by Special Defense and are always long range. Support moves deal no direct damage.",
+      "icons": [
+        { "id": "category_physical", "label": "Physical", "color": "orange", "description": "Resisted by Defense. Close range by default." },
+        { "id": "category_special", "label": "Special", "color": "blue", "description": "Resisted by Special Defense. Always long range." },
+        { "id": "category_support", "label": "Support", "color": "gray", "description": "Deals no direct damage." }
+      ]
+    },
+
+    {
+      "id": "target",
+      "name": "Target Icon",
+      "description": "Indicates who is affected by the move. Green icons = User or Allies. Red icons = Foes.",
+      "icons": [
+        { "id": "target_user", "label": "User", "color": "green", "description": "Affects only the user." },
+        { "id": "target_one_ally", "label": "One Ally", "color": "green", "description": "Affects one chosen ally." },
+        { "id": "target_user_all_allies", "label": "User & All Allies in Range", "color": "green", "description": "Affects the user and all allies in range." },
+        { "id": "target_foe", "label": "Foe", "color": "red", "description": "Affects one chosen foe." },
+        { "id": "target_random_foe", "label": "Random Foe", "color": "red", "description": "Affects a random foe." },
+        { "id": "target_all_foes", "label": "All Foes in Range", "color": "red", "description": "Affects all foes in range." },
+        { "id": "target_area", "label": "Area", "color": "orange", "description": "Affects everyone in the area (allies and foes)." },
+        { "id": "target_battlefield", "label": "Battlefield", "color": "gray", "description": "Targets the battlefield itself. Cannot be evaded or clashed." }
+      ]
+    },
+
+    {
+      "id": "chance_dice",
+      "name": "Chance Dice",
+      "description": "The number of Chance Dice rolled to trigger the move's added effect. At least one die must show a success for the effect to activate.",
+      "icons": [
+        { "id": "chance_1", "label": "Chance 1", "value": 1, "description": "Roll 1 Chance Die." },
+        { "id": "chance_2", "label": "Chance 2", "value": 2, "description": "Roll 2 Chance Dice." },
+        { "id": "chance_3", "label": "Chance 3", "value": 3, "description": "Roll 3 Chance Dice." },
+        { "id": "chance_4", "label": "Chance 4", "value": 4, "description": "Roll 4 Chance Dice." },
+        { "id": "chance_5", "label": "Chance 5", "value": 5, "description": "Roll 5 Chance Dice." }
+      ]
+    },
+
+    {
+      "id": "always_never",
+      "name": "Is Never Affected / Is Always Affected",
+      "description": "Paired with an effect box to indicate guaranteed or impossible triggering.",
+      "icons": [
+        { "id": "always_affected", "label": "Always Affected", "symbol": "checkmark", "color": "green", "description": "The target will always be affected by this effect." },
+        { "id": "never_affected", "label": "Never Affected", "symbol": "cross", "color": "red", "description": "The target will never be affected by this effect." }
+      ]
+    },
+
+    {
+      "id": "accuracy",
+      "name": "Reduced Accuracy",
+      "description": "Reduces the number of successes from the Move's Accuracy Roll.",
+      "icons": [
+        { "id": "accuracy_minus1", "label": "Accuracy -1", "value": -1, "description": "Reduce accuracy roll by 1 success." },
+        { "id": "accuracy_minus2", "label": "Accuracy -2", "value": -2, "description": "Reduce accuracy roll by 2 successes." },
+        { "id": "accuracy_minus3", "label": "Accuracy -3", "value": -3, "description": "Reduce accuracy roll by 3 successes." },
+        { "id": "accuracy_minus5", "label": "Accuracy -5", "value": -5, "description": "Reduce accuracy roll by 5 successes." }
+      ]
+    },
+
+    {
+      "id": "stat_change",
+      "name": "Increase / Reduce Stat",
+      "description": "Modifies a Trait (Attribute) of the User or the Foe. Blue = User's trait. Red = Foe's trait. Arrow Up = Increase. Arrow Down = Decrease.",
+      "stats": ["Strength", "Dexterity", "Vitality", "Special", "Insight", "Defense", "Sp. Def"],
+      "icons": [
+        { "id": "stat_user_buff", "label": "User Stat Buff", "color": "blue", "direction": "up", "description": "Increases a User's Attribute by X points." },
+        { "id": "stat_user_debuff", "label": "User Stat Debuff", "color": "blue", "direction": "down", "description": "Decreases a User's Attribute by X points." },
+        { "id": "stat_foe_buff", "label": "Foe Stat Buff", "color": "red", "direction": "up", "description": "Increases the Foe's Attribute by X points." },
+        { "id": "stat_foe_debuff", "label": "Foe Stat Debuff", "color": "red", "direction": "down", "description": "Decreases the Foe's Attribute by X points." }
+      ]
+    },
+
+    {
+      "id": "modified_damage",
+      "name": "Modified Damage",
+      "description": "Some moves deal or resist damage in special ways.",
+      "icons": [
+        { "id": "damage_add", "label": "Damage +X", "symbol": "+X", "description": "Add the noted number of dice to the Damage Pool." },
+        { "id": "damage_reduce", "label": "Damage -X", "symbol": "-X", "description": "Reduce the noted number of Damage." },
+        { "id": "damage_set", "label": "Damage X", "symbol": "X", "description": "Inflict the noted fixed number of Damage." }
+      ]
+    },
+
+    {
+      "id": "status_condition",
+      "name": "Status Condition Box",
+      "description": "The move inflicts a Status Ailment on the target. Can be paired with a Chance Dice icon to show the probability of inflicting it.",
+      "icons": [
+        { "id": "status_paralyze", "label": "Paralyze", "color": "yellow", "description": "The target is Paralyzed." },
+        { "id": "status_burn1", "label": "Burn 1", "color": "red", "description": "The target receives 1 Burn stack." },
+        { "id": "status_burn2", "label": "Burn 2", "color": "red", "description": "The target receives 2 Burn stacks." },
+        { "id": "status_burn3", "label": "Burn 3", "color": "red", "description": "The target receives 3 Burn stacks." },
+        { "id": "status_sleep", "label": "Sleep", "color": "gray", "description": "The target falls Asleep." },
+        { "id": "status_poison", "label": "Poison", "color": "purple", "description": "The target is Poisoned." },
+        { "id": "status_poison_plus", "label": "Poison+", "color": "purple", "description": "The target is Badly Poisoned." },
+        { "id": "status_frozen", "label": "Frozen", "color": "cyan", "description": "The target is Frozen." },
+        { "id": "status_flinch", "label": "Flinch", "color": "pink", "description": "The target Flinches." },
+        { "id": "status_love", "label": "Love", "color": "pink", "description": "The target falls in Love (Infatuated)." },
+        { "id": "status_confuse", "label": "Confuse", "color": "teal", "description": "The target becomes Confused." }
+      ]
+    },
+
+    {
+      "id": "priority",
+      "name": "Priority / Low Priority",
+      "description": "Modifies when the move acts in the Initiative Order.",
+      "icons": [
+        { "id": "priority_plus1", "label": "Priority +1", "value": 1, "description": "Move acts before normal moves in Initiative." },
+        { "id": "priority_plus2", "label": "Priority +2", "value": 2, "description": "Move acts with high priority." },
+        { "id": "priority_plus3", "label": "Priority +3", "value": 3, "description": "Move acts with very high priority." },
+        { "id": "priority_plus5", "label": "Priority +5", "value": 5, "description": "Move acts with the highest priority." },
+        { "id": "priority_minus6", "label": "Priority -6", "value": -6, "description": "Move takes effect at the end of the Round (Low Priority)." }
+      ]
+    },
+
+    {
+      "id": "special_mechanics",
+      "name": "Special Mechanics",
+      "description": "Unique gameplay flags that modify how a move works.",
+      "icons": [
+        { "id": "block", "label": "Block", "description": "The target can't escape and can't be switched back." },
+        { "id": "charge", "label": "Charge", "description": "The user spends one action charging. The move is rolled with another action on its next turn." },
+        { "id": "fist_based", "label": "Fist Based", "description": "The move requires hands or fists. Affected by Iron Fist ability." },
+        { "id": "heal", "label": "Heal", "description": "The move restores HP to the user or an ally. Healing moves cost 1 Will Point to activate." },
+        { "id": "high_crit", "label": "High Crit", "description": "Score a Critical Hit with 1 success less than required." },
+        { "id": "lethal", "label": "Lethal", "description": "The move inflicts Lethal Damage." },
+        { "id": "must_recharge", "label": "Must Recharge", "description": "After hitting with this move, the user must rest with its first action on the next round." },
+        { "id": "never_fail", "label": "Never Fail", "description": "This move cannot be Evaded, but can be Clashed." },
+        { "id": "rampage", "label": "Rampage", "description": "The user may use this move up to 3 times without interruption. After the Rampage ends, the user becomes Confused." },
+        { "id": "recoil", "label": "Recoil", "description": "The user is hurt by its own move. Roll damage against the foe, then roll each success as damage to the user ignoring its defenses." },
+        { "id": "shield", "label": "Shield", "description": "A defensive move. If the Pokémon performs another Shield Move the next round, that move's Accuracy Roll is reduced by 2 successes." },
+        { "id": "sound_based", "label": "Sound Based", "description": "These moves bypass Substitute, Light Screen, Reflect, and Cover." },
+        { "id": "successive_double", "label": "Double Action", "description": "The move allows 2 attacks in succession before the foe can act." },
+        { "id": "successive_multi", "label": "Successive Actions", "description": "The move allows multiple attacks (up to 5) in succession before the foe can act." },
+        { "id": "switcher", "label": "Switcher Move", "description": "Only one Switcher Move may be used per round. Switches a Pokémon in the battlefield for one of its allies." },
+        { "id": "ranged", "label": "Ranged", "description": "The move can hit targets at long range." },
+        { "id": "area", "label": "Area Attack", "description": "The move affects all targets in the area." }
+      ]
+    },
+
+    {
+      "id": "weather",
+      "name": "Weather",
+      "description": "The move changes the battlefield weather condition.",
+      "icons": [
+        { "id": "weather_sun", "label": "Sunny", "description": "Activates Sunny Day weather." },
+        { "id": "weather_rain", "label": "Rain", "description": "Activates Rain Dance weather." },
+        { "id": "weather_hail", "label": "Hail", "description": "Activates Hail weather." },
+        { "id": "weather_sandstorm", "label": "Sandstorm", "description": "Activates Sandstorm weather." }
+      ]
+    }
+
+  ]
+}
